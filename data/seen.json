@@ -105,7 +105,7 @@
     "board:vysoke-myto": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 15,
+      "consecutiveFailures": 16,
       "failingSince": "2026-11-29T00:17:09.621Z"
     },
     "board:lukova": {
@@ -4954,7 +4954,16 @@
     "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=336213",
     "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=336246",
     "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=336333",
-    "e40021001"
+    "e40021001",
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=336648",
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=336851",
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=336974",
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=336955",
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=336649",
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=336652",
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=336728",
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=336727",
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=336899"
   ],
   "board:vysoke-myto": [
     "https://www.vysoke-myto.cz/uredni-deska/vv-oop-stanoveni-pup-na-sil-ii-a-iii-tr-v-pusobnosti-orp-vysoke-myto-v-ramci-poradani-cyklistickeho-zavodu-letape-czech-republic-by-tour-de-france-pardubice/",
@@ -5411,16 +5420,16 @@
     "OBAS1000AG00-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-11-29T03:31:19.250Z",
-    "board:letohrad": "2026-11-29T03:31:19.250Z",
-    "board:zamberk": "2026-11-29T03:31:19.250Z",
-    "board:ceska-trebova": "2026-11-29T03:31:19.250Z",
-    "board:lanskroun": "2026-11-29T03:31:19.250Z",
-    "board:kraliky": "2026-11-29T03:31:19.250Z",
+    "board:usti-nad-orlici": "2026-11-29T03:45:59.793Z",
+    "board:letohrad": "2026-11-29T03:45:59.793Z",
+    "board:zamberk": "2026-11-29T03:45:59.793Z",
+    "board:ceska-trebova": "2026-11-29T03:45:59.793Z",
+    "board:lanskroun": "2026-11-29T03:45:59.793Z",
+    "board:kraliky": "2026-11-29T03:45:59.793Z",
     "board:vysoke-myto": "2026-11-29T00:01:43.743Z",
-    "board:lukova": "2026-11-29T03:31:19.250Z",
-    "board:tatenice": "2026-11-29T03:31:19.250Z",
-    "board:anenska-studanka": "2026-11-29T03:31:19.250Z",
+    "board:lukova": "2026-11-29T03:45:59.793Z",
+    "board:tatenice": "2026-11-29T03:45:59.793Z",
+    "board:anenska-studanka": "2026-11-29T03:45:59.793Z",
     "board:okres-usti-nad-orlici": "2026-11-29T03:01:32.854Z"
   },
   "board:okres-usti-nad-orlici": [
