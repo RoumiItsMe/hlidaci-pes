@@ -5241,7 +5241,8 @@
     "https://www.vysoke-myto.cz/uredni-deska/navrh-strednedobeho-vyhledu-rozpoctu-mesta-vysokeho-myta-sestaveny-na-obdobi-2028-2030/",
     "https://www.vysoke-myto.cz/uredni-deska/oznameni-provozovateli-o-miste-odstaveni-vozidla-renault/",
     "https://www.vysoke-myto.cz/uredni-deska/jednotne-environmentalni-stanovisko-hala-ecos-vysoke-myto/",
-    "https://www.vysoke-myto.cz/uredni-deska/vv-zverejneni-navrhu-opatreni-obecne-povahy-pro-stanoveni-mistni-upravy-provozu-na-pozemnich-komunikacich-na-pozemcich-p-c-10182-2-10182-1-v-k-u-vysoke-myto/"
+    "https://www.vysoke-myto.cz/uredni-deska/vv-zverejneni-navrhu-opatreni-obecne-povahy-pro-stanoveni-mistni-upravy-provozu-na-pozemnich-komunikacich-na-pozemcich-p-c-10182-2-10182-1-v-k-u-vysoke-myto/",
+    "https://www.vysoke-myto.cz/uredni-deska/vyzva-k-prevzeti-pisemnosti-palahusynets/"
   ],
   "board:lukova": [
     "OBLK1000C9TL-0",
@@ -5437,16 +5438,16 @@
     "OBAS1000AG00-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-11-30T12:01:50.916Z",
-    "board:letohrad": "2026-11-30T12:01:50.916Z",
-    "board:zamberk": "2026-11-30T12:01:50.916Z",
-    "board:ceska-trebova": "2026-11-30T12:01:50.916Z",
-    "board:lanskroun": "2026-11-30T12:01:50.916Z",
-    "board:kraliky": "2026-11-30T12:01:50.916Z",
-    "board:vysoke-myto": "2026-11-30T12:01:50.916Z",
-    "board:lukova": "2026-11-30T12:01:50.916Z",
-    "board:tatenice": "2026-11-30T12:01:50.916Z",
-    "board:anenska-studanka": "2026-11-30T12:01:50.916Z",
+    "board:usti-nad-orlici": "2026-11-30T12:16:21.105Z",
+    "board:letohrad": "2026-11-30T12:16:21.105Z",
+    "board:zamberk": "2026-11-30T12:16:21.105Z",
+    "board:ceska-trebova": "2026-11-30T12:16:21.105Z",
+    "board:lanskroun": "2026-11-30T12:16:21.105Z",
+    "board:kraliky": "2026-11-30T12:16:21.105Z",
+    "board:vysoke-myto": "2026-11-30T12:16:21.105Z",
+    "board:lukova": "2026-11-30T12:16:21.105Z",
+    "board:tatenice": "2026-11-30T12:16:21.105Z",
+    "board:anenska-studanka": "2026-11-30T12:16:21.105Z",
     "board:okres-usti-nad-orlici": "2026-11-30T12:01:50.916Z"
   },
   "board:okres-usti-nad-orlici": [
