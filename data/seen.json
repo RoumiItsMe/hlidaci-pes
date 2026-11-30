@@ -5254,7 +5254,13 @@
     "https://www.vysoke-myto.cz/uredni-deska/oznameni-provozovateli-o-miste-odstaveni-vozidla-renault/",
     "https://www.vysoke-myto.cz/uredni-deska/jednotne-environmentalni-stanovisko-hala-ecos-vysoke-myto/",
     "https://www.vysoke-myto.cz/uredni-deska/vv-zverejneni-navrhu-opatreni-obecne-povahy-pro-stanoveni-mistni-upravy-provozu-na-pozemnich-komunikacich-na-pozemcich-p-c-10182-2-10182-1-v-k-u-vysoke-myto/",
-    "https://www.vysoke-myto.cz/uredni-deska/vyzva-k-prevzeti-pisemnosti-palahusynets/"
+    "https://www.vysoke-myto.cz/uredni-deska/vyzva-k-prevzeti-pisemnosti-palahusynets/",
+    "https://www.vysoke-myto.cz/uredni-deska/dotacni-program-fond-pamatkove-pece-mesta-vysokeho-myta-2027/",
+    "https://www.vysoke-myto.cz/uredni-deska/program-podpory-v-oblasti-kultury-v-roce-2027/",
+    "https://www.vysoke-myto.cz/uredni-deska/program-podpory-v-oblasti-skolstvi-v-roce-2027/",
+    "https://www.vysoke-myto.cz/uredni-deska/program-podpory-v-oblasti-socialnich-sluzeb-zdravotnictvi-a-rodiny-v-roce-2027/",
+    "https://www.vysoke-myto.cz/uredni-deska/program-podpory-v-oblasti-sportu-v-roce-2027/",
+    "https://www.vysoke-myto.cz/uredni-deska/program-podpory-v-oblasti-zivotniho-prostredi-v-roce-2027/"
   ],
   "board:lukova": [
     "OBLK1000C9TL-0",
@@ -5454,16 +5460,16 @@
     "OBAS1000AI2C-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-11-30T23:01:39.119Z",
-    "board:letohrad": "2026-11-30T23:01:39.119Z",
-    "board:zamberk": "2026-11-30T23:01:39.119Z",
-    "board:ceska-trebova": "2026-11-30T23:01:39.119Z",
-    "board:lanskroun": "2026-11-30T23:01:39.119Z",
-    "board:kraliky": "2026-11-30T23:01:39.119Z",
-    "board:vysoke-myto": "2026-11-30T23:01:39.119Z",
-    "board:lukova": "2026-11-30T23:01:39.119Z",
-    "board:tatenice": "2026-11-30T23:01:39.119Z",
-    "board:anenska-studanka": "2026-11-30T23:01:39.119Z",
+    "board:usti-nad-orlici": "2026-11-30T23:16:04.470Z",
+    "board:letohrad": "2026-11-30T23:16:04.470Z",
+    "board:zamberk": "2026-11-30T23:16:04.470Z",
+    "board:ceska-trebova": "2026-11-30T23:16:04.470Z",
+    "board:lanskroun": "2026-11-30T23:16:04.470Z",
+    "board:kraliky": "2026-11-30T23:16:04.470Z",
+    "board:vysoke-myto": "2026-11-30T23:16:04.470Z",
+    "board:lukova": "2026-11-30T23:16:04.470Z",
+    "board:tatenice": "2026-11-30T23:16:04.470Z",
+    "board:anenska-studanka": "2026-11-30T23:16:04.470Z",
     "board:okres-usti-nad-orlici": "2026-11-30T22:31:47.510Z"
   },
   "board:okres-usti-nad-orlici": [
