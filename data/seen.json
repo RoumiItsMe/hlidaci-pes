@@ -330,7 +330,7 @@
     },
     {
       "id": "1283915852",
-      "price": 3790000
+      "price": 3690000
     },
     {
       "id": "2444947532",
@@ -5295,7 +5295,8 @@
     "OBLK1000D2MK-0",
     "OBLK1000D2OA-0",
     "OBLK1000D2NF-0",
-    "OBLK1000D37G-0"
+    "OBLK1000D37G-0",
+    "OBLK1000D5HO-0"
   ],
   "board:tatenice": [
     "OBTA1000A1D9-0",
@@ -5447,16 +5448,16 @@
     "OBAS1000AG00-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-11-30T13:46:09.762Z",
-    "board:letohrad": "2026-11-30T13:46:09.762Z",
-    "board:zamberk": "2026-11-30T13:46:09.762Z",
-    "board:ceska-trebova": "2026-11-30T13:46:09.762Z",
-    "board:lanskroun": "2026-11-30T13:46:09.762Z",
-    "board:kraliky": "2026-11-30T13:46:09.762Z",
-    "board:vysoke-myto": "2026-11-30T13:46:09.762Z",
-    "board:lukova": "2026-11-30T13:46:09.762Z",
-    "board:tatenice": "2026-11-30T13:46:09.762Z",
-    "board:anenska-studanka": "2026-11-30T13:46:09.762Z",
+    "board:usti-nad-orlici": "2026-11-30T14:01:37.506Z",
+    "board:letohrad": "2026-11-30T14:01:37.506Z",
+    "board:zamberk": "2026-11-30T14:01:37.506Z",
+    "board:ceska-trebova": "2026-11-30T14:01:37.506Z",
+    "board:lanskroun": "2026-11-30T14:01:37.506Z",
+    "board:kraliky": "2026-11-30T14:01:37.506Z",
+    "board:vysoke-myto": "2026-11-30T14:01:37.506Z",
+    "board:lukova": "2026-11-30T14:01:37.506Z",
+    "board:tatenice": "2026-11-30T14:01:37.506Z",
+    "board:anenska-studanka": "2026-11-30T14:01:37.506Z",
     "board:okres-usti-nad-orlici": "2026-11-30T13:16:14.989Z"
   },
   "board:okres-usti-nad-orlici": [
