@@ -5315,7 +5315,8 @@
     "https://www.vysoke-myto.cz/uredni-deska/program-podpory-v-oblasti-skolstvi-v-roce-2027/",
     "https://www.vysoke-myto.cz/uredni-deska/program-podpory-v-oblasti-socialnich-sluzeb-zdravotnictvi-a-rodiny-v-roce-2027/",
     "https://www.vysoke-myto.cz/uredni-deska/program-podpory-v-oblasti-sportu-v-roce-2027/",
-    "https://www.vysoke-myto.cz/uredni-deska/program-podpory-v-oblasti-zivotniho-prostredi-v-roce-2027/"
+    "https://www.vysoke-myto.cz/uredni-deska/program-podpory-v-oblasti-zivotniho-prostredi-v-roce-2027/",
+    "https://www.vysoke-myto.cz/uredni-deska/navrh-rozpoctu-mikroregionu-vysokomytsko-na-rok-2027/"
   ],
   "board:lukova": [
     "OBLK1000C9TL-0",
@@ -5516,16 +5517,16 @@
     "OBAS1000AI2C-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-01T15:01:39.426Z",
-    "board:letohrad": "2026-12-01T15:01:39.426Z",
-    "board:zamberk": "2026-12-01T15:01:39.426Z",
-    "board:ceska-trebova": "2026-12-01T15:01:39.426Z",
-    "board:lanskroun": "2026-12-01T15:01:39.426Z",
-    "board:kraliky": "2026-12-01T15:01:39.426Z",
-    "board:vysoke-myto": "2026-12-01T15:01:39.426Z",
-    "board:lukova": "2026-12-01T15:01:39.426Z",
-    "board:tatenice": "2026-12-01T15:01:39.426Z",
-    "board:anenska-studanka": "2026-12-01T15:01:39.426Z",
+    "board:usti-nad-orlici": "2026-12-01T15:16:23.357Z",
+    "board:letohrad": "2026-12-01T15:16:23.357Z",
+    "board:zamberk": "2026-12-01T15:16:23.357Z",
+    "board:ceska-trebova": "2026-12-01T15:16:23.357Z",
+    "board:lanskroun": "2026-12-01T15:16:23.357Z",
+    "board:kraliky": "2026-12-01T15:16:23.357Z",
+    "board:vysoke-myto": "2026-12-01T15:16:23.357Z",
+    "board:lukova": "2026-12-01T15:16:23.357Z",
+    "board:tatenice": "2026-12-01T15:16:23.357Z",
+    "board:anenska-studanka": "2026-12-01T15:16:23.357Z",
     "board:okres-usti-nad-orlici": "2026-12-01T14:46:09.688Z"
   },
   "board:okres-usti-nad-orlici": [
