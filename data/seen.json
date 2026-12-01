@@ -103,10 +103,10 @@
       "failingSince": null
     },
     "board:vysoke-myto": {
-      "failing": true,
+      "failing": false,
       "lastAlertAt": null,
-      "consecutiveFailures": 1,
-      "failingSince": "2026-12-01T14:32:28.049Z"
+      "consecutiveFailures": 0,
+      "failingSince": null
     },
     "board:lukova": {
       "failing": false,
@@ -411,6 +411,18 @@
     {
       "id": "4077805644",
       "price": 2750000
+    },
+    {
+      "id": "2483515468",
+      "price": 4730000
+    },
+    {
+      "id": "101150796",
+      "price": 8790000
+    },
+    {
+      "id": "1896312908",
+      "price": 3570000
     }
   ],
   "byty:bezrealitky": [
@@ -3275,6 +3287,18 @@
     {
       "fingerprint": "2750000_25",
       "source": "Sreality.cz"
+    },
+    {
+      "fingerprint": "4730000_54",
+      "source": "Sreality.cz"
+    },
+    {
+      "fingerprint": "8790000_103",
+      "source": "Sreality.cz"
+    },
+    {
+      "fingerprint": "3570000_37",
+      "source": "Sreality.cz"
     }
   ],
   "pozemky-glamping:__fingerprints": [
@@ -5492,17 +5516,17 @@
     "OBAS1000AI2C-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-01T14:31:20.280Z",
-    "board:letohrad": "2026-12-01T14:31:20.280Z",
-    "board:zamberk": "2026-12-01T14:31:20.280Z",
-    "board:ceska-trebova": "2026-12-01T14:31:20.280Z",
-    "board:lanskroun": "2026-12-01T14:31:20.280Z",
-    "board:kraliky": "2026-12-01T14:31:20.280Z",
-    "board:vysoke-myto": "2026-12-01T14:16:04.514Z",
-    "board:lukova": "2026-12-01T14:31:20.280Z",
-    "board:tatenice": "2026-12-01T14:31:20.280Z",
-    "board:anenska-studanka": "2026-12-01T14:31:20.280Z",
-    "board:okres-usti-nad-orlici": "2026-12-01T13:46:09.030Z"
+    "board:usti-nad-orlici": "2026-12-01T14:46:09.688Z",
+    "board:letohrad": "2026-12-01T14:46:09.688Z",
+    "board:zamberk": "2026-12-01T14:46:09.688Z",
+    "board:ceska-trebova": "2026-12-01T14:46:09.688Z",
+    "board:lanskroun": "2026-12-01T14:46:09.688Z",
+    "board:kraliky": "2026-12-01T14:46:09.688Z",
+    "board:vysoke-myto": "2026-12-01T14:46:09.688Z",
+    "board:lukova": "2026-12-01T14:46:09.688Z",
+    "board:tatenice": "2026-12-01T14:46:09.688Z",
+    "board:anenska-studanka": "2026-12-01T14:46:09.688Z",
+    "board:okres-usti-nad-orlici": "2026-12-01T14:46:09.688Z"
   },
   "board:okres-usti-nad-orlici": [
     "e33239062",
