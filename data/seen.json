@@ -427,6 +427,10 @@
     {
       "id": "1238261836",
       "price": 2990000
+    },
+    {
+      "id": "3151847500",
+      "price": 3120000
     }
   ],
   "byty:bezrealitky": [
@@ -791,6 +795,10 @@
     {
       "id": "6b0ee959df79097ca50e79f7",
       "price": 2990000
+    },
+    {
+      "id": "6b10418205414c92020313c8",
+      "price": 3120000
     }
   ],
   "byty:realitymix": [
@@ -1141,6 +1149,10 @@
     {
       "id": "8775225",
       "price": null
+    },
+    {
+      "id": "6565109",
+      "price": 3120000
     }
   ],
   "byty:bazos": [
@@ -3335,6 +3347,10 @@
     {
       "fingerprint": "2990000_64",
       "source": "Sreality.cz"
+    },
+    {
+      "fingerprint": "3120000_63",
+      "source": "Sreality.cz"
     }
   ],
   "pozemky-glamping:__fingerprints": [
@@ -5361,7 +5377,8 @@
     "https://www.vysoke-myto.cz/uredni-deska/program-podpory-v-oblasti-zivotniho-prostredi-v-roce-2027/",
     "https://www.vysoke-myto.cz/uredni-deska/navrh-rozpoctu-mikroregionu-vysokomytsko-na-rok-2027/",
     "https://www.vysoke-myto.cz/uredni-deska/oznameni-o-konani-valne-hromady-dso-ceskomoravske-pomezi-17-12-2026/",
-    "https://www.vysoke-myto.cz/uredni-deska/drazebni-vyhlaska-067-ex-10709-22-100/"
+    "https://www.vysoke-myto.cz/uredni-deska/drazebni-vyhlaska-067-ex-10709-22-100/",
+    "https://www.vysoke-myto.cz/uredni-deska/vv-oop-stanoveni-pup-na-sil-iii-3179-iii-03528-a-pk-v-k-u-hrusova-v-ramci-pokracujici-vystavby-dalnice-d35-dzbanov-litomysl/"
   ],
   "board:lukova": [
     "OBLK1000C9TL-0",
@@ -5562,17 +5579,17 @@
     "OBAS1000AI2C-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-02T16:01:45.354Z",
-    "board:letohrad": "2026-12-02T16:01:45.354Z",
-    "board:zamberk": "2026-12-02T16:01:45.354Z",
-    "board:ceska-trebova": "2026-12-02T16:01:45.354Z",
-    "board:lanskroun": "2026-12-02T16:01:45.354Z",
-    "board:kraliky": "2026-12-02T16:01:45.354Z",
-    "board:vysoke-myto": "2026-12-02T16:01:45.354Z",
-    "board:lukova": "2026-12-02T16:01:45.354Z",
-    "board:tatenice": "2026-12-02T16:01:45.354Z",
-    "board:anenska-studanka": "2026-12-02T16:01:45.354Z",
-    "board:okres-usti-nad-orlici": "2026-12-02T15:16:00.622Z"
+    "board:usti-nad-orlici": "2026-12-02T16:16:20.572Z",
+    "board:letohrad": "2026-12-02T16:16:20.572Z",
+    "board:zamberk": "2026-12-02T16:16:20.572Z",
+    "board:ceska-trebova": "2026-12-02T16:16:20.572Z",
+    "board:lanskroun": "2026-12-02T16:16:20.572Z",
+    "board:kraliky": "2026-12-02T16:16:20.572Z",
+    "board:vysoke-myto": "2026-12-02T16:16:20.572Z",
+    "board:lukova": "2026-12-02T16:16:20.572Z",
+    "board:tatenice": "2026-12-02T16:16:20.572Z",
+    "board:anenska-studanka": "2026-12-02T16:16:20.572Z",
+    "board:okres-usti-nad-orlici": "2026-12-02T16:16:20.572Z"
   },
   "board:okres-usti-nad-orlici": [
     "e33239062",
