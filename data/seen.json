@@ -85,10 +85,10 @@
       "failingSince": null
     },
     "board:lanskroun": {
-      "failing": true,
+      "failing": false,
       "lastAlertAt": null,
-      "consecutiveFailures": 1,
-      "failingSince": "2026-12-03T12:04:04.419Z"
+      "consecutiveFailures": 0,
+      "failingSince": null
     },
     "board:okres-usti-nad-orlici": {
       "failing": false,
@@ -109,16 +109,16 @@
       "failingSince": null
     },
     "board:lukova": {
-      "failing": true,
+      "failing": false,
       "lastAlertAt": null,
-      "consecutiveFailures": 1,
-      "failingSince": "2026-12-03T12:05:47.589Z"
+      "consecutiveFailures": 0,
+      "failingSince": null
     },
     "board:tatenice": {
-      "failing": true,
+      "failing": false,
       "lastAlertAt": null,
-      "consecutiveFailures": 1,
-      "failingSince": "2026-12-03T12:07:21.493Z"
+      "consecutiveFailures": 0,
+      "failingSince": null
     },
     "board:anenska-studanka": {
       "failing": false,
@@ -5589,17 +5589,17 @@
     "OBAS1000AI2C-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-03T12:01:36.098Z",
-    "board:letohrad": "2026-12-03T12:01:36.098Z",
-    "board:zamberk": "2026-12-03T12:01:36.098Z",
-    "board:ceska-trebova": "2026-12-03T12:01:36.098Z",
-    "board:lanskroun": "2026-12-03T11:46:09.432Z",
-    "board:kraliky": "2026-12-03T12:01:36.098Z",
-    "board:vysoke-myto": "2026-12-03T12:01:36.098Z",
-    "board:lukova": "2026-12-03T11:46:09.432Z",
-    "board:tatenice": "2026-12-03T11:46:09.432Z",
-    "board:anenska-studanka": "2026-12-03T12:01:36.098Z",
-    "board:okres-usti-nad-orlici": "2026-12-03T11:01:42.121Z"
+    "board:usti-nad-orlici": "2026-12-03T12:16:01.574Z",
+    "board:letohrad": "2026-12-03T12:16:01.574Z",
+    "board:zamberk": "2026-12-03T12:16:01.574Z",
+    "board:ceska-trebova": "2026-12-03T12:16:01.574Z",
+    "board:lanskroun": "2026-12-03T12:16:01.574Z",
+    "board:kraliky": "2026-12-03T12:16:01.574Z",
+    "board:vysoke-myto": "2026-12-03T12:16:01.574Z",
+    "board:lukova": "2026-12-03T12:16:01.574Z",
+    "board:tatenice": "2026-12-03T12:16:01.574Z",
+    "board:anenska-studanka": "2026-12-03T12:16:01.574Z",
+    "board:okres-usti-nad-orlici": "2026-12-03T12:16:01.574Z"
   },
   "board:okres-usti-nad-orlici": [
     "e33239062",
