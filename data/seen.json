@@ -13,10 +13,10 @@
       "failingSince": null
     },
     "byty:idnes": {
-      "failing": true,
+      "failing": false,
       "lastAlertAt": null,
-      "consecutiveFailures": 1,
-      "failingSince": "2026-12-03T14:15:49.397Z"
+      "consecutiveFailures": 0,
+      "failingSince": null
     },
     "byty:realitymix": {
       "failing": false,
@@ -43,10 +43,10 @@
       "failingSince": null
     },
     "pozemky-glamping:idnes": {
-      "failing": true,
+      "failing": false,
       "lastAlertAt": null,
-      "consecutiveFailures": 1,
-      "failingSince": "2026-12-03T14:16:02.285Z"
+      "consecutiveFailures": 0,
+      "failingSince": null
     },
     "pozemky-glamping:realitymix": {
       "failing": false,
@@ -5025,7 +5025,8 @@
     "MULA1004MYBB-0",
     "MULA1004NWGN-0",
     "MULA1004LZ1V-0",
-    "MULA1004OD5I-0"
+    "MULA1004OD5I-0",
+    "MULA1004OM8C-0"
   ],
   "board:kraliky": [
     "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=318505",
@@ -5598,17 +5599,17 @@
     "OBAS1000AI2C-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-03T14:16:05.979Z",
-    "board:letohrad": "2026-12-03T14:16:05.979Z",
-    "board:zamberk": "2026-12-03T14:16:05.979Z",
-    "board:ceska-trebova": "2026-12-03T14:16:05.979Z",
-    "board:lanskroun": "2026-12-03T14:16:05.979Z",
-    "board:kraliky": "2026-12-03T14:16:05.979Z",
-    "board:vysoke-myto": "2026-12-03T14:16:05.979Z",
-    "board:lukova": "2026-12-03T14:16:05.979Z",
-    "board:tatenice": "2026-12-03T14:16:05.979Z",
-    "board:anenska-studanka": "2026-12-03T14:16:05.979Z",
-    "board:okres-usti-nad-orlici": "2026-12-03T13:16:16.715Z"
+    "board:usti-nad-orlici": "2026-12-03T14:31:24.512Z",
+    "board:letohrad": "2026-12-03T14:31:24.512Z",
+    "board:zamberk": "2026-12-03T14:31:24.512Z",
+    "board:ceska-trebova": "2026-12-03T14:31:24.512Z",
+    "board:lanskroun": "2026-12-03T14:31:24.512Z",
+    "board:kraliky": "2026-12-03T14:31:24.512Z",
+    "board:vysoke-myto": "2026-12-03T14:31:24.512Z",
+    "board:lukova": "2026-12-03T14:31:24.512Z",
+    "board:tatenice": "2026-12-03T14:31:24.512Z",
+    "board:anenska-studanka": "2026-12-03T14:31:24.512Z",
+    "board:okres-usti-nad-orlici": "2026-12-03T14:31:24.512Z"
   },
   "board:okres-usti-nad-orlici": [
     "e33239062",
