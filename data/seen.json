@@ -5016,7 +5016,8 @@
     "MULA1004MJKZ-0",
     "MULA1004MYBB-0",
     "MULA1004NWGN-0",
-    "MULA1004LZ1V-0"
+    "MULA1004LZ1V-0",
+    "MULA1004OD5I-0"
   ],
   "board:kraliky": [
     "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=318505",
@@ -5588,16 +5589,16 @@
     "OBAS1000AI2C-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-03T07:46:10.287Z",
-    "board:letohrad": "2026-12-03T07:46:10.287Z",
-    "board:zamberk": "2026-12-03T07:46:10.287Z",
-    "board:ceska-trebova": "2026-12-03T07:46:10.287Z",
-    "board:lanskroun": "2026-12-03T07:46:10.287Z",
-    "board:kraliky": "2026-12-03T07:46:10.287Z",
-    "board:vysoke-myto": "2026-12-03T07:46:10.287Z",
-    "board:lukova": "2026-12-03T07:46:10.287Z",
-    "board:tatenice": "2026-12-03T07:46:10.287Z",
-    "board:anenska-studanka": "2026-12-03T07:46:10.287Z",
+    "board:usti-nad-orlici": "2026-12-03T08:01:39.472Z",
+    "board:letohrad": "2026-12-03T08:01:39.472Z",
+    "board:zamberk": "2026-12-03T08:01:39.472Z",
+    "board:ceska-trebova": "2026-12-03T08:01:39.472Z",
+    "board:lanskroun": "2026-12-03T08:01:39.472Z",
+    "board:kraliky": "2026-12-03T08:01:39.472Z",
+    "board:vysoke-myto": "2026-12-03T08:01:39.472Z",
+    "board:lukova": "2026-12-03T08:01:39.472Z",
+    "board:tatenice": "2026-12-03T08:01:39.472Z",
+    "board:anenska-studanka": "2026-12-03T08:01:39.472Z",
     "board:okres-usti-nad-orlici": "2026-12-03T07:31:23.816Z"
   },
   "board:okres-usti-nad-orlici": [
