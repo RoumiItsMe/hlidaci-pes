@@ -718,7 +718,7 @@
     },
     {
       "id": "6af44dff76c425d3500a2d75",
-      "price": 4500000
+      "price": 3800000
     },
     {
       "id": "6af6d6692517231d6e0480b9",
@@ -3355,6 +3355,10 @@
     {
       "fingerprint": "3120000_63",
       "source": "Sreality.cz"
+    },
+    {
+      "fingerprint": "3800000_94",
+      "source": "Reality.iDNES.cz"
     }
   ],
   "pozemky-glamping:__fingerprints": [
@@ -5584,16 +5588,16 @@
     "OBAS1000AI2C-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-03T07:31:23.816Z",
-    "board:letohrad": "2026-12-03T07:31:23.816Z",
-    "board:zamberk": "2026-12-03T07:31:23.816Z",
-    "board:ceska-trebova": "2026-12-03T07:31:23.816Z",
-    "board:lanskroun": "2026-12-03T07:31:23.816Z",
-    "board:kraliky": "2026-12-03T07:31:23.816Z",
-    "board:vysoke-myto": "2026-12-03T07:31:23.816Z",
-    "board:lukova": "2026-12-03T07:31:23.816Z",
-    "board:tatenice": "2026-12-03T07:31:23.816Z",
-    "board:anenska-studanka": "2026-12-03T07:31:23.816Z",
+    "board:usti-nad-orlici": "2026-12-03T07:46:10.287Z",
+    "board:letohrad": "2026-12-03T07:46:10.287Z",
+    "board:zamberk": "2026-12-03T07:46:10.287Z",
+    "board:ceska-trebova": "2026-12-03T07:46:10.287Z",
+    "board:lanskroun": "2026-12-03T07:46:10.287Z",
+    "board:kraliky": "2026-12-03T07:46:10.287Z",
+    "board:vysoke-myto": "2026-12-03T07:46:10.287Z",
+    "board:lukova": "2026-12-03T07:46:10.287Z",
+    "board:tatenice": "2026-12-03T07:46:10.287Z",
+    "board:anenska-studanka": "2026-12-03T07:46:10.287Z",
     "board:okres-usti-nad-orlici": "2026-12-03T07:31:23.816Z"
   },
   "board:okres-usti-nad-orlici": [
@@ -5643,6 +5647,12 @@
       "source": "idnes",
       "sourceLabel": "Reality.iDNES.cz",
       "at": "2026-11-30T13:31:18.458Z"
+    },
+    {
+      "key": "4500000>3800000",
+      "source": "idnes",
+      "sourceLabel": "Reality.iDNES.cz",
+      "at": "2026-12-03T07:45:55.491Z"
     }
   ],
   "pozemky-glamping:__changes": []
