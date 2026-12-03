@@ -5398,7 +5398,8 @@
     "https://www.vysoke-myto.cz/uredni-deska/drazebni-vyhlaska-067-ex-10709-22-100/",
     "https://www.vysoke-myto.cz/uredni-deska/vv-oop-stanoveni-pup-na-sil-iii-3179-iii-03528-a-pk-v-k-u-hrusova-v-ramci-pokracujici-vystavby-dalnice-d35-dzbanov-litomysl/",
     "https://www.vysoke-myto.cz/uredni-deska/vv-oop-stanoveni-prechodne-upravy-provozu-na-silnicich-ii-a-iii-tridy-na-uzemi-spravniho-obvodu-mestskeho-uradu-vysoke-myto-pri-provadeni-bezne-udrzby/",
-    "https://www.vysoke-myto.cz/uredni-deska/vv-oop-stanoveni-pup-na-mk-namesti-tyrsovo-a-v-ulicich-zamesti-dolni-t-g-masaryka-jungmannova-a-bj-krawce-v-k-u-a-obci-chocen-z-duvodu-poradani-kulturne-spolecenskych-akci-zpivani-u-van/"
+    "https://www.vysoke-myto.cz/uredni-deska/vv-oop-stanoveni-pup-na-mk-namesti-tyrsovo-a-v-ulicich-zamesti-dolni-t-g-masaryka-jungmannova-a-bj-krawce-v-k-u-a-obci-chocen-z-duvodu-poradani-kulturne-spolecenskych-akci-zpivani-u-van/",
+    "https://www.vysoke-myto.cz/uredni-deska/oznameni-mv-o-vyhlaseni-narizeni-6-2026-o-parkovnem/"
   ],
   "board:lukova": [
     "OBLK1000C9TL-0",
@@ -5599,16 +5600,16 @@
     "OBAS1000AI2C-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-03T15:01:35.229Z",
-    "board:letohrad": "2026-12-03T15:01:35.229Z",
-    "board:zamberk": "2026-12-03T15:01:35.229Z",
-    "board:ceska-trebova": "2026-12-03T15:01:35.229Z",
-    "board:lanskroun": "2026-12-03T15:01:35.229Z",
-    "board:kraliky": "2026-12-03T15:01:35.229Z",
-    "board:vysoke-myto": "2026-12-03T15:01:35.229Z",
-    "board:lukova": "2026-12-03T15:01:35.229Z",
-    "board:tatenice": "2026-12-03T15:01:35.229Z",
-    "board:anenska-studanka": "2026-12-03T15:01:35.229Z",
+    "board:usti-nad-orlici": "2026-12-03T15:16:08.573Z",
+    "board:letohrad": "2026-12-03T15:16:08.573Z",
+    "board:zamberk": "2026-12-03T15:16:08.573Z",
+    "board:ceska-trebova": "2026-12-03T15:16:08.573Z",
+    "board:lanskroun": "2026-12-03T15:16:08.573Z",
+    "board:kraliky": "2026-12-03T15:16:08.573Z",
+    "board:vysoke-myto": "2026-12-03T15:16:08.573Z",
+    "board:lukova": "2026-12-03T15:16:08.573Z",
+    "board:tatenice": "2026-12-03T15:16:08.573Z",
+    "board:anenska-studanka": "2026-12-03T15:16:08.573Z",
     "board:okres-usti-nad-orlici": "2026-12-03T14:31:24.512Z"
   },
   "board:okres-usti-nad-orlici": [
