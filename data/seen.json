@@ -5598,16 +5598,16 @@
     "OBAS1000AI2C-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-03T13:31:29.536Z",
-    "board:letohrad": "2026-12-03T13:31:29.536Z",
-    "board:zamberk": "2026-12-03T13:31:29.536Z",
-    "board:ceska-trebova": "2026-12-03T13:31:29.536Z",
-    "board:lanskroun": "2026-12-03T13:31:29.536Z",
-    "board:kraliky": "2026-12-03T13:31:29.536Z",
-    "board:vysoke-myto": "2026-12-03T13:31:29.536Z",
-    "board:lukova": "2026-12-03T13:31:29.536Z",
-    "board:tatenice": "2026-12-03T13:31:29.536Z",
-    "board:anenska-studanka": "2026-12-03T13:31:29.536Z",
+    "board:usti-nad-orlici": "2026-12-03T13:35:24.941Z",
+    "board:letohrad": "2026-12-03T13:35:24.941Z",
+    "board:zamberk": "2026-12-03T13:35:24.941Z",
+    "board:ceska-trebova": "2026-12-03T13:35:24.941Z",
+    "board:lanskroun": "2026-12-03T13:35:24.941Z",
+    "board:kraliky": "2026-12-03T13:35:24.941Z",
+    "board:vysoke-myto": "2026-12-03T13:35:24.941Z",
+    "board:lukova": "2026-12-03T13:35:24.941Z",
+    "board:tatenice": "2026-12-03T13:35:24.941Z",
+    "board:anenska-studanka": "2026-12-03T13:35:24.941Z",
     "board:okres-usti-nad-orlici": "2026-12-03T13:16:16.715Z"
   },
   "board:okres-usti-nad-orlici": [
@@ -5652,12 +5652,6 @@
     "e40989993"
   ],
   "byty:__changes": [
-    {
-      "key": "3790000>3690000",
-      "source": "idnes",
-      "sourceLabel": "Reality.iDNES.cz",
-      "at": "2026-11-30T13:31:18.458Z"
-    },
     {
       "key": "4500000>3800000",
       "source": "idnes",
