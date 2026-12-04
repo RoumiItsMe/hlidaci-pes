@@ -222,7 +222,25 @@ const COLUMN_MIGRATIONS = [
   // Ruční sloučení / rozdělení bytů (group.js, manual-groups.js): nabídky se stejným tokenem tvoří jeden byt
   // a automatické spojování se jich netýká. NULL = automatika. Oddělená nabídka má token jen pro sebe.
   { table: "listings", column: "manual_group", ddl: "TEXT" },
+  // Ceny, které nabídka kdy měla (JSON pole čísel), pro slučování bytů (group.js, pricesOf): zlevněný byt, který
+  // realitka vložila znovu pod novým ID, má ve staré nabídce starou cenu. Udržuje ho trigger nad `events`
+  // (PRICE_HISTORY_TRIGGER), ať se nemusí hlídat v každé cestě, která cenu mění.
+  { table: "listings", column: "price_history", ddl: "TEXT", backfill: `UPDATE listings SET price_history = ${priceHistorySql("listings.id")}` },
 ];
+
+// Události s cenou nabídky: vznik, změna ceny, prodej (iDNES ukazuje cenu prodaného bytu).
+function priceHistorySql(listingIdExpr) {
+  return `(SELECT json_group_array(p) FROM (SELECT DISTINCT p FROM (
+      SELECT new_price_czk AS p FROM events WHERE listing_id = ${listingIdExpr} AND event_type IN ('created', 'price_change', 'sold') AND new_price_czk IS NOT NULL
+      UNION SELECT old_price_czk FROM events WHERE listing_id = ${listingIdExpr} AND event_type = 'price_change' AND old_price_czk IS NOT NULL
+    ) ORDER BY p))`;
+}
+
+const PRICE_HISTORY_TRIGGER = `CREATE TRIGGER IF NOT EXISTS events_price_history AFTER INSERT ON events
+  WHEN NEW.event_type IN ('created', 'price_change', 'sold')
+  BEGIN
+    UPDATE listings SET price_history = ${priceHistorySql("NEW.listing_id")} WHERE id = NEW.listing_id;
+  END;`;
 
 function runMigrations(db) {
   for (const { table, column, ddl, backfill } of COLUMN_MIGRATIONS) {
@@ -232,6 +250,7 @@ function runMigrations(db) {
       if (backfill) db.exec(backfill);
     }
   }
+  db.exec(PRICE_HISTORY_TRIGGER);
   // Cena, datum prodeje nebo podaný vklad znamenají, že je byt prodaný (viz
   // sale-record.js) — zapíše se i verdikt. Starší záznamy, kde se cena
   // zapsala jen v detailu bytu, ho nemají a byt pak zůstával ve frontě Katastr

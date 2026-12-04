@@ -6,23 +6,39 @@
 // PROTIŘEČÍ — jiná výměra nebo jiná známá cena. Chybějící údaj (RK cenu nezveřejnila, portál plochu neuvádí)
 // rozpor není, jinak by byla každá nabídka "na vyžádání" podezřelá. Potvrzení bytu ho zamkne (manual-groups.js).
 
-import { AREA_TOLERANCE_M2, byPriority } from "./group.js";
+import { AREA_TOLERANCE_M2, byPriority, pricesCompatible, samePrice, streetKey } from "./group.js";
 
 /**
- * Nabídky si neprotiřečí: stejná dispozice, výměra v toleranci (nebo jedna chybí) a cena shodná (nebo jedna chybí).
+ * Nabídky si neprotiřečí: stejná dispozice, výměra v toleranci (nebo jedna chybí) a cena shodná (nebo jedna chybí;
+ * shodná i dřívější cena — zlevněný a znovu vložený byt, viz pricesCompatible v group.js). Jiná cena je spor, jen
+ * když nabídky běžely současně: stará nabídka, která skončila dřív, než se objevila nová za nižší cenu, je historie
+ * téhož bytu, ne rozpor.
  */
 export function compatible(a, b) {
   if (a.disposition != null && b.disposition != null && a.disposition !== b.disposition) return false;
   if (a.area_m2 != null && b.area_m2 != null && Math.abs(a.area_m2 - b.area_m2) > AREA_TOLERANCE_M2) return false;
-  if (a.price_czk != null && b.price_czk != null && a.price_czk !== b.price_czk) return false;
+  if (!pricesCompatible(a, b) && liveTogether(a, b)) return false;
   return true;
 }
 
+// Běžely nabídky někdy současně? Bez data objevení to nevíme — pak ano (spor se radši ukáže). Překryv kratší než
+// den se nepočítá: znovu vložená nabídka se ve sběru objeví o pár sekund dřív, než stará zmizí (Mazánkova, Ústí).
+const OVERLAP_GRACE_MS = 24 * 60 * 60 * 1000;
+function liveTogether(a, b) {
+  const span = (m) => [Date.parse(m.first_seen_at), m.removed_at && m.status !== "active" && m.status !== "reserved" ? Date.parse(m.removed_at) : Infinity];
+  const [a0, a1] = span(a);
+  const [b0, b1] = span(b);
+  if (!Number.isFinite(a0) || !Number.isFinite(b0)) return true;
+  return Math.min(a1, b1) - Math.max(a0, b0) > OVERLAP_GRACE_MS;
+}
+
 /**
- * Byty, se kterými jde daný byt ručně sloučit: nejdřív byty ve stejném domě (přesná adresa) bez ohledu na dispozici
- * — portál ji u téhož bytu může mít vyplněnou špatně (Letohrad, Podměstí 219: iDNES 5+kk, ostatní 5+1) —, pak jiné
- * byty téže dispozice (nebo bez dispozice); v obou skupinách nejdřív ty s nejbližší výměrou, pak podle adresy;
- * nejvýš `limit`. `groups` jsou všechny byty z groupListings.
+ * Byty, se kterými jde daný byt ručně sloučit: byty ve stejném domě (přesná adresa) bez ohledu na dispozici — portál
+ * ji u téhož bytu může mít vyplněnou špatně (Letohrad, Podměstí 219: iDNES 5+kk, ostatní 5+1) — a jiné byty téže
+ * dispozice (nebo bez dispozice); nejvýš `limit`. Pořadí podle toho, co s bytem sdílejí: stejný dům, stejná ulice
+ * téhož města, stejná cena (i dřívější), pak nejbližší výměra a adresa. Dřív rozhodovala hlavně výměra a nabídka
+ * bez výměry (Bazoš) skončila za limitem, i když seděla cena, ulice i město — sloučit ji nešlo ani ručně (Žamberk,
+ * Dukelská 970, 12/2026). `groups` jsou všechny byty z groupListings.
  */
 export function mergeCandidates(groups, group, limit = 30) {
   const rep = group.members[0];
@@ -33,15 +49,22 @@ export function mergeCandidates(groups, group, limit = 30) {
   const disposition = dispositionOf(group) ?? rep?.disposition ?? null;
   const houses = new Set(group.members.map((m) => m.exact_address).filter(Boolean));
   const sameHouse = new Set(groups.filter((g) => g.members.some((m) => m.exact_address && houses.has(m.exact_address))).map((g) => g.key));
+  const streets = new Set(group.members.map(streetKey).filter(Boolean));
+  const shared = (g) =>
+    (sameHouse.has(g.key) ? 4 : 0) +
+    (g.members.some((m) => streets.has(streetKey(m))) ? 2 : 0) +
+    (g.members.some((m) => group.members.some((x) => samePrice(m, x))) ? 1 : 0);
   return groups
     .filter((g) => g !== group && g.key !== group.key)
     .filter((g) => sameHouse.has(g.key) || disposition == null || dispositionOf(g) == null || dispositionOf(g) === disposition)
+    .map((g) => ({ g, rank: shared(g) }))
     .sort((a, b) => {
-      const da = area != null && areaOf(a) != null ? Math.abs(areaOf(a) - area) : Infinity;
-      const db = area != null && areaOf(b) != null ? Math.abs(areaOf(b) - area) : Infinity;
-      return Number(sameHouse.has(b.key)) - Number(sameHouse.has(a.key)) || da - db || addressOf(a).localeCompare(addressOf(b), "cs");
+      const da = area != null && areaOf(a.g) != null ? Math.abs(areaOf(a.g) - area) : Infinity;
+      const db = area != null && areaOf(b.g) != null ? Math.abs(areaOf(b.g) - area) : Infinity;
+      return b.rank - a.rank || da - db || addressOf(a.g).localeCompare(addressOf(b.g), "cs");
     })
-    .slice(0, limit);
+    .slice(0, limit)
+    .map(({ g }) => g);
 }
 
 const median = (values) => {

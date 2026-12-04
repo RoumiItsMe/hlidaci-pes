@@ -875,9 +875,32 @@ vnitřku popisu, protože iDNES předsazuje titulek). Text se porovnává **bez
 interpunkce** (portály liší jen tečku × vykřičník) a u RealityMIX se bere z
 `geo_json.text`, kam se jeho popis ukládá. Jen když se z textu rozhodnout
 nedá (žádný nebo příliš krátký), spojí se přes **přesnou shodu adresy včetně
-ulice** (na pořadí částí nezáleží) — jen město nestačí. Porovnávají se jen
-inzeráty z různých portálů a jen dvojice, kde aspoň jeden cenu nemá nebo mají
-stejnou; dva inzeráty s různou cenou jsou vždy dva byty.
+ulice** (na pořadí částí nezáleží, „ul.“ nic neznamená a přesná adresa se bere
+bez čísla domu: „Žamberk, ul. Dukelská“ = „Dukelská 970, Žamberk“) — jen město
+nestačí. Porovnávají se jen inzeráty z různých portálů a jen dvojice, kde aspoň
+jeden cenu nemá, nebo mají stejnou — **i dřívější** (viz níž); dva inzeráty,
+jejichž ceny se nikdy neshodovaly, jsou vždy dva byty.
+
+**Inzerát bez výměry** (Bazoš ji často neuvádí) se porovnává taky: spojí ho
+shoda textu, nebo stejná dispozice, stejná cena a stejná ulice téhož města.
+Dřív bez výměry zůstával vždycky sám (Žamberk, Dukelská 970, 12/2026: cena,
+ulice, město i text seděly).
+
+**Zlevněný a znovu vložený byt.** Realitka byt zlevní a vloží znovu pod novým
+ID; staré nabídky mají starou cenu a appka z nich dělala druhý, „zmizelý“ byt.
+Každá nabídka proto nese **historii cen** (`listings.price_history`, JSON pole —
+vznik, změny ceny, prodej; udržuje ho trigger nad `events` v `db.js`, pro stará
+data se doplnil při migraci) a „stejná cena“ znamená, že obě nabídky **někdy**
+měly stejnou cenu (`samePrice` / `pricesCompatible` v `group.js`). Při zavedení
+to spojilo 9 bytů v Ústí a 3 v Náchodě — samé zlevněné a znovu vložené byty
+(Dukelská 970 Žamberk, Lhotka 195, Knapovec 6, Říčky 91, Pražská 1527, Růžová
+1963, Kostelecká 1828…).
+
+**Různá města se nespojí nikdy** (`differentCities`): když přesná adresa jedné
+nabídky uvádí město, které adresa druhé vůbec nezmiňuje (bez okresního dovětku),
+nespojí je ani shoda dispozice, ceny a výměry. Dřív automatika podle ceny a
+výměry přidala k Žamberku byt z Mazánkovy v Ústí (3+1 za 3 590 000 Kč, 72 a
+73 m²). Bez přesné adresy se nerozhoduje. Testy `group-price-history.test.js`.
 
 **Stejná cena, ale jiná výměra.** Portály uvádějí u téhož bytu různou plochu
 (RealityMIX počítá se sklepem: 58 m² místo 52 m², 54 místo 36 m²). Takový
@@ -900,8 +923,10 @@ heuristiku nejde doladit pro každý případ. Proto má uživatel **poslední s
 
 - **Oddělit** — u každé nabídky bytu (v detailu, sekce 🔗 *Sloučení nabídek*, i na stránce Sloučení). Nabídka zůstane
   jako samostatný byt a už se k ničemu automaticky nepřipojí; ostatní nabídky bytu se nedotkne.
-- **Sloučit s jiným bytem** — výběr z bytů téže dispozice (nejbližší výměra první); byty ve stejném domě (přesná
-  adresa) se nabízejí vždy a jako první, i s jinou dispozicí — portál ji může mít špatně. Obě nabídky jsou pak jeden byt.
+- **Sloučit s jiným bytem** — výběr z bytů téže dispozice; byty ve stejném domě (přesná adresa) se nabízejí vždy, i
+  s jinou dispozicí — portál ji může mít špatně. Pořadí podle toho, co s bytem sdílejí: dům, ulice téhož města, cena
+  (i dřívější), pak nejbližší výměra (dřív rozhodovala hlavně výměra a nabídka bez výměry skončila za limitem 30
+  položek, takže nešla sloučit ani ručně). Obě nabídky jsou pak jeden byt.
 - **Ano, týž byt** — potvrzení sloučeného bytu tak, jak je; byt se zamkne a přestane se připomínat.
 - **Vrátit na automatiku** — ruční zásah se zruší a nabídky se znovu seskupí podle cen, výměr a textu.
 
@@ -923,7 +948,9 @@ Bazoš si v textu rozbije „m²“ na „m and sup2;“ (tak to posílá v HTML
 Plochu jde v detailu bytu opravit ručně — ruční hodnotu sběr nepřepisuje.
 
 **Co jde ke kontrole** (`group-review.js`, testy `group-review.test.js`): sloučené byty, kde si nabídky **protiřečí** —
-jiná výměra (mimo toleranci 1 m²) nebo jiná známá cena. Chybějící údaj (RK cenu nezveřejnila, portál plochu neuvádí)
+jiná výměra (mimo toleranci 1 m²) nebo jiná známá cena u nabídek, které **běžely současně** (déle než den; stará
+nabídka zlevněného bytu, která skončila před novou, je historie, ne spor — a shoda v dřívější ceně spor není nikdy).
+Chybějící údaj (RK cenu nezveřejnila, portál plochu neuvádí)
 rozpor není, jinak by byla podezřelá každá nabídka „na vyžádání“. Spory se hledají mezi dvojicemi, ne přes souvislé
 komponenty: nabídka bez ceny by jinak „přemostila“ dvě nabídky s různou cenou. Pak se postupně vyřazuje nabídka s nejvíc
 spory (při shodě ta méně důvěryhodného portálu), vyřazené jsou ve výpisu zvýrazněné s důvodem („výměra 58 m² místo 52 m²“,

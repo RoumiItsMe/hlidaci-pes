@@ -50,7 +50,7 @@ function clusterByArea(members) {
   const { find, union } = unionFind(members.length);
   for (let i = 0; i < members.length; i++) {
     for (let j = i + 1; j < members.length; j++) {
-      if (Math.abs(members[i].area_m2 - members[j].area_m2) <= AREA_TOLERANCE_M2) union(i, j);
+      if (Math.abs(members[i].area_m2 - members[j].area_m2) <= AREA_TOLERANCE_M2 && !differentCities(members[i], members[j])) union(i, j);
     }
   }
   const clusters = new Map();
@@ -228,15 +228,75 @@ function addressParts(address) {
     .filter(Boolean);
 }
 
-// Přesná shoda adresy včetně ulice/části (aspoň 2 části, např. "Křib,
-// Česká Třebová") — jen město nestačí, to sdílí desítky bytů. Na pořadí
-// částí nezáleží: portály je řadí různě ("U Stadionu, Parník, Česká
-// Třebová" × "U Stadionu, Česká Třebová - Parník").
-function sameStreetAddress(a, b) {
-  const pa = addressParts(a);
-  const pb = addressParts(b);
-  if (!pa || !pb || pa.length < 2 || pb.length < 2) return false;
-  return pa.length === pb.length && [...pa].sort().join("|") === [...pb].sort().join("|");
+// Ulice (nebo část obce) a město nabídky jako klíč, nebo null. Aspoň 2 části, např. "Křib, Česká Třebová" — jen
+// město nestačí, to sdílí desítky bytů. Na pořadí částí nezáleží: portály je řadí různě ("U Stadionu, Parník, Česká
+// Třebová" × "U Stadionu, Česká Třebová - Parník"), a "ul." před ulicí nic neznamená (Bazoš: "Žamberk, ul.
+// Dukelská" × iDNES "Dukelská, Žamberk"). Přesná adresa ("Dukelská 970, Žamberk", ruian.js) má přednost — bez
+// čísla domu, ať se potká s adresou z inzerátu, která číslo nemá.
+const streetPart = (part) => part.replace(/^(?:ul\.|ulice)\s*/, "").trim();
+export function streetKey(listing) {
+  const exact = /^(.+?)\s+\d{1,5}(?:\s*\/\s*\d{1,3}[a-z]?)?\s*,\s*(.+)$/i.exec(String(listing.exact_address ?? "").trim());
+  const parts = exact ? [exact[1], exact[2]].map((p) => p.toLowerCase().trim()) : (addressParts(listing.address) ?? []).map(streetPart).filter(Boolean);
+  return parts.length >= 2 ? [...parts].sort().join("|") : null;
+}
+
+// Město z přesné adresy ("Dukelská 970, Žamberk", i "Růžová 1963, 54701 Náchod"), nebo null.
+function exactCity(listing) {
+  const city = String(listing.exact_address ?? "")
+    .split(",")[1]
+    ?.replace(/^\s*\d{3}\s?\d{2}\s+/, "")
+    .trim()
+    .toLowerCase();
+  return city && city.length >= 3 ? city : null;
+}
+const addressText = (listing) =>
+  [listing.address, listing.exact_address]
+    .filter(Boolean)
+    .join(", ")
+    .replace(/,?\s*okr(?:es)?\.?\s+[^,]+/gi, "") // "okr. Ústí nad Orlicí" mají všechny regionální inzeráty
+    .toLowerCase();
+
+/**
+ * Nabídky jsou podle adres v různých městech: přesná adresa jedné uvádí město, které adresa druhé vůbec nezmiňuje.
+ * Takové se nikdy nespojí, ani při shodě dispozice, ceny a výměry (Mazánkova 1204 v Ústí a Dukelská v Žamberku,
+ * obě 3+1 za 3 590 000 Kč, 72 a 73 m², byly jeden byt). Bez přesné adresy (nebo bez adresy u druhé) se nerozhoduje.
+ */
+export function differentCities(a, b) {
+  const missing = (x, y) => {
+    const city = exactCity(x);
+    const text = addressText(y);
+    return city != null && text !== "" && !text.includes(city);
+  };
+  return missing(a, b) || missing(b, a);
+}
+
+function sameStreet(a, b) {
+  const ka = streetKey(a);
+  return ka != null && ka === streetKey(b);
+}
+
+// Ceny, které nabídka kdy měla: aktuální a historie (sloupec `price_history`, JSON pole — udržuje ho db.js z událostí).
+// Realitka byt často zlevní a vloží znovu pod novým ID; stará nabídka má pak starou cenu, ale je to tentýž byt.
+function pricesOf(listing) {
+  const prices = new Set(listing.price_czk != null ? [listing.price_czk] : []);
+  try {
+    for (const p of JSON.parse(listing.price_history || "[]")) if (Number.isFinite(p)) prices.add(p);
+  } catch {
+    // nečitelná historie = jen aktuální cena
+  }
+  return prices;
+}
+
+/** Obě nabídky mají cenu a některou měly obě (i dřív, viz pricesOf). */
+export function samePrice(a, b) {
+  if (a.price_czk == null || b.price_czk == null) return false;
+  const pb = pricesOf(b);
+  return [...pricesOf(a)].some((p) => pb.has(p));
+}
+
+/** Cena spojení nebrání: jedna z nabídek cenu nemá, nebo měly obě některou stejnou (viz samePrice). */
+export function pricesCompatible(a, b) {
+  return a.price_czk == null || b.price_czk == null || samePrice(a, b);
 }
 
 // Dispozice, kterou poli portálu opravuje vlastní text inzerátu: pole říká jednu, text zmiňuje jedinou jinou a tu
@@ -259,17 +319,22 @@ function dispositionsOf(listing) {
 // spolehlivější signál; adresa se použije jen tam, kde popis nejde
 // porovnat (RealityMIX ho appka nezískává, viz README) — a musí být přesná
 // včetně ulice, protože stejné byty v jednom panelovém domě jsou běžné.
+// Výměru jeden z inzerátů neuvádí (Bazoš ji často nemá): pak nerozhoduje a spojí shoda textu, nebo stejná cena
+// (i z historie cen) ve stejné ulici téhož města — u stejné dispozice to náhoda je jen výjimečně (Žamberk,
+// Dukelská 970, 12/2026: Bazoš bez výměry zůstával sám, i když cena, ulice i text seděly).
 // Dispozice se musí shodovat v polích portálů, nebo ji pole jednoho z nich opravuje vlastní text (textDisposition)
 // — pak ale rozhoduje jen shoda textů, adresa nestačí.
 function sameFlatAcrossPortals(a, b) {
   if (a.source === b.source) return false;
   if (a.disposition == null || b.disposition == null) return false;
+  if (differentCities(a, b)) return false;
   const sameField = a.disposition === b.disposition;
   if (!sameField && !dispositionsOf(a).some((d) => dispositionsOf(b).includes(d))) return false;
+  if (a.area_m2 == null || b.area_m2 == null) return descriptionsMatch(a, b) === true || (sameField && samePrice(a, b) && sameStreet(a, b));
   if (!areasCompatible(a, b)) return false;
   const byDescription = descriptionsMatch(a, b);
   if (byDescription !== null) return byDescription;
-  return sameField && sameStreetAddress(a.address, b.address);
+  return sameField && sameStreet(a, b);
 }
 
 // Spojí skupiny, které patří k sobě, ale ve výše spočítaném klíči
@@ -279,9 +344,9 @@ function sameFlatAcrossPortals(a, b) {
 //  - inzeráty bez ceny napříč portály (viz sameFlatAcrossPortals) — cenu
 //    neuvádí RK, ne appka, takže je nemá čím spojit jinak.
 // Porovnávají se dvojice, kde aspoň jeden inzerát cenu nemá, NEBO mají obě
-// stejnou cenu — dva inzeráty s cenou, které se v ceně NEshodují, jsou
-// vědomě dva byty. (Stejná cena ale RŮZNÁ plocha napříč portály typicky
-// znamená, že RK uvedla dvě různá čísla plochy ve svém inzerátu — např.
+// stejnou cenu (i dřívější, viz pricesOf — zlevněný a znovu vložený byt) — dva
+// inzeráty s cenou, které se v ceně nikdy neshodovaly, jsou vědomě dva byty.
+// (Stejná cena ale RŮZNÁ plocha napříč portály typicky znamená, že RK uvedla dvě různá čísla plochy ve svém inzerátu — např.
 // "66 m2 s příslušenstvím, z toho 61 m2 vlastní plocha" — a různé portály
 // si vybraly každý jiné; `sameFlatAcrossPortals`/`areasCompatible` to musí
 // dostat šanci rozpoznat, ne to rovnou zavřít na vstupu.)
@@ -310,8 +375,9 @@ function mergeLinkedGroups(groups, listings, pairwise = listings, forced = []) {
 
   // Inzerát s dispozicí opravenou textem (textDisposition) se porovná i s inzeráty té opravené dispozice.
   const byDisposition = new Map();
+  // Inzerát bez výměry se porovnává taky (sameFlatAcrossPortals ho spojí jen podle textu, nebo ceny a ulice).
   for (const l of pairwise) {
-    if (l.disposition == null || l.area_m2 == null) continue;
+    if (l.disposition == null) continue;
     for (const d of dispositionsOf(l)) {
       if (!byDisposition.has(d)) byDisposition.set(d, []);
       byDisposition.get(d).push(l);
@@ -320,7 +386,7 @@ function mergeLinkedGroups(groups, listings, pairwise = listings, forced = []) {
   for (const same of byDisposition.values()) {
     for (let i = 0; i < same.length; i++) {
       for (let j = i + 1; j < same.length; j++) {
-        if (same[i].price_czk != null && same[j].price_czk != null && same[i].price_czk !== same[j].price_czk) continue;
+        if (!pricesCompatible(same[i], same[j])) continue;
         if (sameFlatAcrossPortals(same[i], same[j])) link(same[i].id, same[j].id);
       }
     }
