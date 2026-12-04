@@ -729,6 +729,19 @@ a Bazoš přesměrují na výpis, iDNES napíše jen „nabídka již není akti
     LV i konec plomby — cenu pak jde zadat hned). Když to pořád nejde poznat, odlož
     znovu: počká se na konec dalšího řízení. Se zapsanou jednotkou odložení
     neplatí (plombu na ní appka sleduje sama); „Vrátit mezi nerozhodnuté“ ho smaže.
+  - **„Nebyl to prodej“** (fáze ceny) — řízení, podle kterého je u bytu „vklad podán“,
+    skončilo, ale kupní cena v katastru není: nejspíš to byla zástava, darování nebo
+    něco jiného než prodej. API katastru předmět řízení neříká (vrací jen úkony —
+    plombování, povolení a provedení vkladu), takže to rozhodne uživatel. Zruší se
+    prodej, vklad i konec plomby; bez ručně zapsané jednotky i jednotka a LV, které
+    appka podle řízení odhadla (ruční jednotka zůstane a hlídá se dál). Kontrola se
+    zapíše jako provedená a byt se vrátí mezi čekající na vklad. Dům bez jednotky se
+    hned znovu projde celý (`selectBuildingsToScan`, do té doby se hlídala jen
+    odhadnutá jednotka) a úkol se vrátí, až v domě skončí další řízení — jako
+    u „Rozhodnu až po vkladu“, protože který byt to je, se pozná z kupní ceny na LV.
+    Odhad jednotky zůstává zapnutý. Byt prodaný podle portálu tlačítko nemá. Případ:
+    12/2026, Trávník 1906 (Česká Třebová) a V Aleji 744 (Letohrad) — řízení skončila
+    provedením vkladu, cena v katastru žádná.
     Rozvrh dnů od rezervace platí dál jen tam, kam API nedosáhne: dům bez skenu
     (bez klíče, nový, rozpočet nestačil), starší sken, byt bez přesné adresy.
     Po půl roce bez plomby byt skončí jako „nezjištěno“ jako dřív. Fáze ceny se
@@ -835,7 +848,8 @@ a Bazoš přesměrují na výpis, iDNES napíše jen „nabídka již není akti
   „Ověřená cena“ a „Datum prodeje“ a cena se započítá do statistik; prázdné pole
   nikdy nepřepíše dřív zapsanou hodnotu), *Zatím nic* (odsune k dalšímu
   kontrolnímu bodu), *Neprodáno* (byt je „Staženo (neprodáno)“ a ze statistik
-  cen prodejů se vyřadí), *Zrušit „vklad podán“* a *Vrátit do fronty* u
+  cen prodejů se vyřadí), *Nebyl to prodej* (ve fázi ceny, i v detailu bytu; viz výš)
+  a *Vrátit do fronty* u
   vyřízených. U zmizelých bytů **bez** rezervace jsou *Prodáno* / *Neprodáno* /
   *Zatím nic* jako dřív. Výsledek se zapisuje na všechny portály, kde byt je.
 - „Neprodáno" platí jen do dalšího zmizení: když se byt po kontrole vrátí do

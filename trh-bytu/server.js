@@ -1930,6 +1930,11 @@ function knBtn(action, label, cls, confirmText = null) {
 // Vrácení bytu mezi nerozhodnuté smaže i cenu a datum prodeje (sale-record.js) —
 // když nějaké jsou, tlačítko se nejdřív zeptá.
 const RESET_CONFIRM = "Vrátit byt mezi nerozhodnuté? Smaže se i zadaná cena a datum prodeje.";
+// "Nebyl to prodej" ve fázi ceny (sale-record.js, notSale): řízení skončilo, ale kupní cena v katastru není.
+// Byt prodaný jen podle portálu tlačítko nemá — jeho prodej na řízení nestojí.
+const NOT_SALE_CONFIRM =
+  "Řízení skončilo a kupní cena v katastru není, takže to nejspíš nebyl prodej (třeba zástava)? Zruší se „vklad podán“ i prodej a s nimi jednotka a LV, které appka podle řízení odhadla (ručně zapsaná jednotka zůstane). Appka dál hlídá dům a ozve se, až tam skončí další řízení.";
+const notSaleBtn = () => knBtn("not-sale", "Nebyl to prodej", "kn-btn--later", NOT_SALE_CONFIRM);
 
 // Co o domě ví API katastru (kn-scan.js): plomby po rezervaci. U bytu se
 // zapsanou jednotkou je to přímý údaj, jinak jen nápověda — v domě se
@@ -2084,7 +2089,7 @@ function renderSaleSection({ rep, members, status, verdict, track, addressInfo: 
       <input type="text" name="lv_number" value="${esc(lv ?? "")}" placeholder="LV č." class="kn-lv" maxlength="20" title="Číslo listu vlastnictví">
       <input type="number" name="verified_sale_price_czk" min="0" step="1" value="${price ?? ""}" placeholder="kupní cena v Kč">
       <label class="kn-date">datum prodeje <input type="date" name="verified_sale_date" value="${esc(saleDate ?? "")}" title="Datum podpisu smlouvy nebo vkladu do katastru"></label>
-      ${knBtn("record", "Uložit", "kn-btn--sold")}${verdict ? knBtn("reset", "Vrátit mezi nerozhodnuté", "kn-btn--later", price != null || saleDate ? RESET_CONFIRM : null) : ""}`
+      ${knBtn("record", "Uložit", "kn-btn--sold")}${track?.stage === "price" && !soldListing ? notSaleBtn() : ""}${verdict ? knBtn("reset", "Vrátit mezi nerozhodnuté", "kn-btn--later", price != null || saleDate ? RESET_CONFIRM : null) : ""}`
   );
   return `<details class="sale-section" id="prodej"${status !== "active" || hasData ? " open" : ""}>
       <summary><strong>🏛️ Prodej a katastr</strong> <span class="muted">— ${esc(stage)}</span></summary>
@@ -2395,7 +2400,7 @@ function renderKnQueue(db) {
     const { lookup, houseFacts, buildingId } = lookupFor(e);
     const forms =
       t.stage === "price"
-        ? actionForm(encId, `${lvInput(e)}${unitInput(e)}<label class="kn-date">vklad podán <input type="date" name="kn_filed_at" value="${esc(e.knFiledAt ?? "")}" title="Den podání vkladu — jde opravit"></label><label class="kn-date">konec plomby <input type="date" name="kn_plomba_end" value="${esc(e.plombaEnd ?? "")}" title="Kdy plomba (řízení o vkladu) končí nebo skončila — po něm jde v katastru zjistit kupní cenu. Můžeš zadat i budoucí termín; prázdné pole ho smaže."></label>${btn("plomba", "Uložit konec plomby", "kn-btn--later")}${saleFields(e)}${btn("sold", "Cena zjištěna", "kn-btn--sold")}${btn("check", "Zatím nic", "kn-btn--later")}${btn("reset", "Zrušit „vklad podán“", "kn-btn--later")}`)
+        ? actionForm(encId, `${lvInput(e)}${unitInput(e)}<label class="kn-date">vklad podán <input type="date" name="kn_filed_at" value="${esc(e.knFiledAt ?? "")}" title="Den podání vkladu — jde opravit"></label><label class="kn-date">konec plomby <input type="date" name="kn_plomba_end" value="${esc(e.plombaEnd ?? "")}" title="Kdy plomba (řízení o vkladu) končí nebo skončila — po něm jde v katastru zjistit kupní cenu. Můžeš zadat i budoucí termín; prázdné pole ho smaže."></label>${btn("plomba", "Uložit konec plomby", "kn-btn--later")}${saleFields(e)}${btn("sold", "Cena zjištěna", "kn-btn--sold")}${btn("check", "Zatím nic", "kn-btn--later")}${e.g.members.some((m) => m.status === "sold") ? "" : notSaleBtn()}`)
         : actionForm(
             encId,
             `${lvInput(e)}${unitInput(e)}<label class="kn-date">vklad podán <input type="date" name="kn_filed_at" value="${todayLocal}" title="Den, kdy byl v katastru podán návrh na vklad — plomba (nepovinné, výchozí dnes)"></label>${btn("filed", "Vklad podán", "kn-btn--sold")}${btn("check", "Zatím nic", "kn-btn--later")}${btn("withdrawn", "Neprodáno", "")}`
@@ -2793,7 +2798,7 @@ const server = createServer(async (req, res) => {
     const id = decodeURIComponent(knMatch[1]);
     const fields = await parseBody(req);
     const action = fields.action;
-    const group = ["filed", "unit", "not-unit", "sold", "withdrawn", "check", "wait-vklad", "reset", "record", "plomba"].includes(action) ? findGroupForListing(db.prepare("SELECT * FROM listings").all(), id) : null;
+    const group = ["filed", "unit", "not-unit", "sold", "withdrawn", "check", "wait-vklad", "not-sale", "reset", "record", "plomba"].includes(action) ? findGroupForListing(db.prepare("SELECT * FROM listings").all(), id) : null;
     if (group) {
       const now = nowIso();
       const today = now.slice(0, 10);
@@ -2812,6 +2817,9 @@ const server = createServer(async (req, res) => {
       } else if (action === "wait-vklad") {
         // "Rozhodnu až po vkladu": potvrzení plomby se odloží, dokud v domě neskončí řízení o vkladu (kn-plomba.js).
         input = { waitVklad: true };
+      } else if (action === "not-sale") {
+        // "Nebyl to prodej": řízení skončilo bez kupní ceny — zpět mezi čekající na vklad, dům se hlídá dál.
+        input = { notSale: true };
       } else if (action === "check") {
         input = { checked: true, lv: given(fields.lv_number), unit: given(fields.unit_number) };
       } else if (action === "withdrawn") {

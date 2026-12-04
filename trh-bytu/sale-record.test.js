@@ -106,9 +106,9 @@ test("fronta Katastr: 'Vklad podán' s prázdnými poli nic dalšího nepřepí�
   assert.deepEqual(u, { kn_filed_at: "2026-10-09", sale_verdict: "sold", kn_checked_at: NOW });
 });
 
-test("currentSaleState čte verdikt, vklad, odhad a konec plomby ze skupiny nabídek", () => {
-  const members = [{ id: "a", sale_verdict: null }, { id: "b", sale_verdict: "sold", kn_filed_at: "2026-10-09", kn_auto_unit: "412/5", kn_plomba_end: "2026-10-30" }];
-  assert.deepEqual(currentSaleState(members), { verdict: "sold", filedAt: "2026-10-09", autoUnit: "412/5", plombaEnd: "2026-10-30" });
+test("currentSaleState čte verdikt, vklad, odhad, konec plomby a ruční jednotku ze skupiny nabídek", () => {
+  const members = [{ id: "a", sale_verdict: null, unit_number: "412/7" }, { id: "b", sale_verdict: "sold", kn_filed_at: "2026-10-09", kn_auto_unit: "412/5", kn_plomba_end: "2026-10-30" }];
+  assert.deepEqual(currentSaleState(members), { verdict: "sold", filedAt: "2026-10-09", autoUnit: "412/5", plombaEnd: "2026-10-30", unit: "412/7" });
 });
 
 test("družstevní byt: poslední inzerovaná cena se do statistik počítá snížená o 10 %", () => {

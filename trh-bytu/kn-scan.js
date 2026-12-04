@@ -139,9 +139,12 @@ export function collectTrackedGroups(db, now = Date.now()) {
  * 1/CYCLE_DAYS všech domů denně. (Kontrolní bod rozvrhu na pořadí
  * vliv nemá: byt, který nikdo nikdy "nezkontroloval", je podle rozvrhu
  * k vyřízení pořád, takže by se domy obnovovaly každé 2 dny a dávkování by
- * přestalo fungovat.)
+ * přestalo fungovat.) Hned se projde i dům, který je teď potřeba projít celý
+ * (`full` — byt v něm nemá jednotku), ale naposledy se skenovaly jen jednotky:
+ * typicky po "Nebyl to prodej", kdy se zrušila jednotka odhadnutá podle řízení,
+ * které prodej nebylo, a do té doby se hlídala jen ona.
  *
- * @param buildings `[{ id, changedAt? }]` (changedAt = kdy naposledy zmizel inzerát některého bytu, ms)
+ * @param buildings `[{ id, changedAt?, full? }]` (changedAt = kdy naposledy zmizel inzerát některého bytu, ms)
  * @param scans     Map id → poslední sken
  */
 export function selectBuildingsToScan(buildings, scans, now = Date.now()) {
@@ -149,7 +152,8 @@ export function selectBuildingsToScan(buildings, scans, now = Date.now()) {
   const noUnits = (b) => scans.get(b.id)?.units?.length === 0;
   const cycleDays = (b) => (noUnits(b) ? NO_UNITS_RECHECK_DAYS : CYCLE_DAYS);
   const changedSinceScan = (b) => scans.has(b.id) && !noUnits(b) && b.changedAt != null && b.changedAt > Date.parse(scans.get(b.id).scannedAt);
-  const fresh = buildings.filter((b) => age(b) === Infinity || changedSinceScan(b));
+  const needsFullScan = (b) => Boolean(b.full) && scans.get(b.id)?.full === false;
+  const fresh = buildings.filter((b) => age(b) === Infinity || changedSinceScan(b) || needsFullScan(b));
   const taken = new Set(fresh.map((b) => b.id));
   const quota = Math.max(1, Math.ceil(buildings.length / CYCLE_DAYS));
   const rotation = buildings

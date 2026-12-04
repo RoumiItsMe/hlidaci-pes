@@ -49,13 +49,27 @@ function field(value, normalize) {
  *                 jde zjistit kupní cenu
  *   - `checked`   jen zapsat, že se kontrolovalo ("Zatím nic")
  *   - `waitVklad` potvrzení plomby odložit, dokud v domě neskončí řízení o vkladu ("Rozhodnu až po vkladu")
+ *   - `notSale`   "Nebyl to prodej": řízení, podle kterého je vklad podán, skončilo bez kupní ceny — zpět mezi
+ *                 čekající na vklad, dům se hlídá dál (viz níž)
  *   - `reset`     vrátit byt mezi nerozhodnuté (smaže verdikt, vklad, kontrolu, cenu, datum prodeje i odložení)
- * @param current  stav bytu před zápisem: `{ verdict, filedAt, autoUnit }`
+ * @param current  stav bytu před zápisem: `{ verdict, filedAt, autoUnit, unit }` (`unit` = ručně zapsaná jednotka)
  * @param now      ISO čas zápisu
  * @returns objekt sloupců ke zápisu (prázdný, když není co měnit)
  */
 export function buildSaleRecordUpdates({ input, current, now }) {
   const today = now.slice(0, 10);
+
+  if (input.notSale) {
+    // Řízení, podle kterého je byt "vklad podán", prodej nebylo — skončilo a kupní cena v katastru není (zástava,
+    // darování…; API katastru předmět řízení neříká). Padá všechno, co se z něj odvodilo: prodej, vklad, konec
+    // plomby, a bez ručně zapsané jednotky i odhadnutá jednotka s LV (byly to údaje toho řízení). Ruční jednotka
+    // zůstává — byt je dál její, jen se na ní zatím neprodávalo. Kontrola proběhla teď. Bez jednotky se dům hlídá
+    // celý a úkol se vrátí, až v něm skončí další řízení (`kn_confirm_wait`, jako "Rozhodnu až po vkladu"): který
+    // byt to je, jde poznat jen z kupní ceny na LV. Odhad jednotky zůstává zapnutý.
+    const updates = { sale_verdict: null, kn_filed_at: null, kn_digest_cp: null, verified_sale_price_czk: null, verified_sale_date: null, kn_plomba_end: null, kn_checked_at: now };
+    if (current.unit) return { ...updates, kn_confirm_wait: null };
+    return { ...updates, kn_auto_unit: null, lv_number: null, kn_confirm_wait: now };
+  }
 
   if (input.reset) {
     // Smaže i cenu a datum prodeje: cena znamená prodáno, takže byt, který se
@@ -139,6 +153,7 @@ export function currentSaleState(members) {
     filedAt: pickOwnValue(members, "kn_filed_at"),
     autoUnit: pickOwnValue(members, "kn_auto_unit"),
     plombaEnd: pickOwnValue(members, "kn_plomba_end"),
+    unit: pickOwnValue(members, "unit_number"),
   };
 }
 
