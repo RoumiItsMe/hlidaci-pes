@@ -87,7 +87,7 @@
     "board:lanskroun": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "failingSince": "2026-12-07T14:04:02.406Z"
     },
     "board:okres-usti-nad-orlici": {
@@ -111,19 +111,19 @@
     "board:lukova": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "failingSince": "2026-12-07T12:50:31.822Z"
     },
     "board:tatenice": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "failingSince": "2026-12-07T12:52:05.729Z"
     },
     "board:anenska-studanka": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "failingSince": "2026-12-07T12:53:39.632Z"
     }
   },
@@ -5512,7 +5512,9 @@
     "https://www.vysoke-myto.cz/uredni-deska/vv-oop-stanoveni-mistni-upravy-provozu-na-pk-na-pozemcich-p-c-2249-19-a-2240-2-v-k-u-vysoke-myto/",
     "https://www.vysoke-myto.cz/uredni-deska/vyzva-k-prevzeti-pisemnosti-milabersky-ondrej/",
     "https://www.vysoke-myto.cz/uredni-deska/verejna-vyhlaska-verejne-projednani-up-skorenice/",
-    "https://www.vysoke-myto.cz/uredni-deska/rozhodnuti-vypousteni-ov-do-pzv-zadost-o-povoleni-k-vypousteni-odpadnich-vod-do-vod-podzemni/"
+    "https://www.vysoke-myto.cz/uredni-deska/rozhodnuti-vypousteni-ov-do-pzv-zadost-o-povoleni-k-vypousteni-odpadnich-vod-do-vod-podzemni/",
+    "https://www.vysoke-myto.cz/uredni-deska/informace-o-konani-zasedani-zastupitelstva-mesta-vysokeho-myta-16-12-2026/",
+    "https://www.vysoke-myto.cz/uredni-deska/oznameni-o-zjistovani-prubehu-hranic-pozemku-pro-kopu-vysoke-myto/"
   ],
   "board:lukova": [
     "OBLK1000C9TL-0",
@@ -5715,13 +5717,13 @@
     "OBAS1000AI2C-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-07T14:01:34.830Z",
-    "board:letohrad": "2026-12-07T14:01:34.830Z",
-    "board:zamberk": "2026-12-07T14:01:34.830Z",
-    "board:ceska-trebova": "2026-12-07T14:01:34.830Z",
+    "board:usti-nad-orlici": "2026-12-07T14:16:18.385Z",
+    "board:letohrad": "2026-12-07T14:16:18.385Z",
+    "board:zamberk": "2026-12-07T14:16:18.385Z",
+    "board:ceska-trebova": "2026-12-07T14:16:18.385Z",
     "board:lanskroun": "2026-12-07T13:46:07.952Z",
-    "board:kraliky": "2026-12-07T14:01:34.830Z",
-    "board:vysoke-myto": "2026-12-07T14:01:34.830Z",
+    "board:kraliky": "2026-12-07T14:16:18.385Z",
+    "board:vysoke-myto": "2026-12-07T14:16:18.385Z",
     "board:lukova": "2026-12-07T12:31:26.674Z",
     "board:tatenice": "2026-12-07T12:31:26.674Z",
     "board:anenska-studanka": "2026-12-07T12:31:26.674Z",
