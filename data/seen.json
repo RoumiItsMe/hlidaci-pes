@@ -85,10 +85,10 @@
       "failingSince": null
     },
     "board:lanskroun": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-07T14:04:02.406Z"
     },
     "board:okres-usti-nad-orlici": {
       "failing": false,
@@ -111,19 +111,19 @@
     "board:lukova": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 5,
+      "consecutiveFailures": 6,
       "failingSince": "2026-12-07T12:50:31.822Z"
     },
     "board:tatenice": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 5,
+      "consecutiveFailures": 6,
       "failingSince": "2026-12-07T12:52:05.729Z"
     },
     "board:anenska-studanka": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 5,
+      "consecutiveFailures": 6,
       "failingSince": "2026-12-07T12:53:39.632Z"
     }
   },
@@ -5715,17 +5715,17 @@
     "OBAS1000AI2C-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-07T13:46:07.952Z",
-    "board:letohrad": "2026-12-07T13:46:07.952Z",
-    "board:zamberk": "2026-12-07T13:46:07.952Z",
-    "board:ceska-trebova": "2026-12-07T13:46:07.952Z",
+    "board:usti-nad-orlici": "2026-12-07T14:01:34.830Z",
+    "board:letohrad": "2026-12-07T14:01:34.830Z",
+    "board:zamberk": "2026-12-07T14:01:34.830Z",
+    "board:ceska-trebova": "2026-12-07T14:01:34.830Z",
     "board:lanskroun": "2026-12-07T13:46:07.952Z",
-    "board:kraliky": "2026-12-07T13:46:07.952Z",
-    "board:vysoke-myto": "2026-12-07T13:46:07.952Z",
+    "board:kraliky": "2026-12-07T14:01:34.830Z",
+    "board:vysoke-myto": "2026-12-07T14:01:34.830Z",
     "board:lukova": "2026-12-07T12:31:26.674Z",
     "board:tatenice": "2026-12-07T12:31:26.674Z",
     "board:anenska-studanka": "2026-12-07T12:31:26.674Z",
-    "board:okres-usti-nad-orlici": "2026-12-07T12:46:20.627Z"
+    "board:okres-usti-nad-orlici": "2026-12-07T14:01:34.830Z"
   },
   "board:okres-usti-nad-orlici": [
     "e33239062",
