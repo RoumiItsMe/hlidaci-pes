@@ -5510,7 +5510,8 @@
     "https://www.vysoke-myto.cz/uredni-deska/verejna-vyhlaska-verejne-projednani-zmena-c-4-up-vysoke-myto/",
     "https://www.vysoke-myto.cz/uredni-deska/vv-oop-stanoveni-mistni-upravy-provozu-na-pk-na-pozemcich-p-c-2249-19-a-2240-2-v-k-u-vysoke-myto/",
     "https://www.vysoke-myto.cz/uredni-deska/vyzva-k-prevzeti-pisemnosti-milabersky-ondrej/",
-    "https://www.vysoke-myto.cz/uredni-deska/verejna-vyhlaska-verejne-projednani-up-skorenice/"
+    "https://www.vysoke-myto.cz/uredni-deska/verejna-vyhlaska-verejne-projednani-up-skorenice/",
+    "https://www.vysoke-myto.cz/uredni-deska/rozhodnuti-vypousteni-ov-do-pzv-zadost-o-povoleni-k-vypousteni-odpadnich-vod-do-vod-podzemni/"
   ],
   "board:lukova": [
     "OBLK1000C9TL-0",
@@ -5713,13 +5714,13 @@
     "OBAS1000AI2C-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-07T13:01:31.293Z",
-    "board:letohrad": "2026-12-07T13:01:31.293Z",
-    "board:zamberk": "2026-12-07T13:01:31.293Z",
-    "board:ceska-trebova": "2026-12-07T13:01:31.293Z",
+    "board:usti-nad-orlici": "2026-12-07T13:09:53.316Z",
+    "board:letohrad": "2026-12-07T13:09:53.316Z",
+    "board:zamberk": "2026-12-07T13:09:53.316Z",
+    "board:ceska-trebova": "2026-12-07T13:09:53.316Z",
     "board:lanskroun": "2026-12-07T12:31:26.674Z",
-    "board:kraliky": "2026-12-07T13:01:31.293Z",
-    "board:vysoke-myto": "2026-12-07T13:01:31.293Z",
+    "board:kraliky": "2026-12-07T13:09:53.316Z",
+    "board:vysoke-myto": "2026-12-07T13:09:53.316Z",
     "board:lukova": "2026-12-07T12:31:26.674Z",
     "board:tatenice": "2026-12-07T12:31:26.674Z",
     "board:anenska-studanka": "2026-12-07T12:31:26.674Z",
