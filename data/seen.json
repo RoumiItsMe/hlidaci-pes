@@ -5194,7 +5194,8 @@
     "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=336899",
     "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337078",
     "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337045",
-    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337035"
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337035",
+    "e41441268"
   ],
   "board:vysoke-myto": [
     "https://www.vysoke-myto.cz/uredni-deska/vv-oop-stanoveni-pup-na-sil-ii-a-iii-tr-v-pusobnosti-orp-vysoke-myto-v-ramci-poradani-cyklistickeho-zavodu-letape-czech-republic-by-tour-de-france-pardubice/",
@@ -5674,16 +5675,16 @@
     "OBAS1000AI2C-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-07T01:46:07.094Z",
-    "board:letohrad": "2026-12-07T01:46:07.094Z",
-    "board:zamberk": "2026-12-07T01:46:07.094Z",
-    "board:ceska-trebova": "2026-12-07T01:46:07.094Z",
-    "board:lanskroun": "2026-12-07T01:46:07.094Z",
-    "board:kraliky": "2026-12-07T01:46:07.094Z",
-    "board:vysoke-myto": "2026-12-07T01:46:07.094Z",
-    "board:lukova": "2026-12-07T01:46:07.094Z",
-    "board:tatenice": "2026-12-07T01:46:07.094Z",
-    "board:anenska-studanka": "2026-12-07T01:46:07.094Z",
+    "board:usti-nad-orlici": "2026-12-07T02:01:31.554Z",
+    "board:letohrad": "2026-12-07T02:01:31.554Z",
+    "board:zamberk": "2026-12-07T02:01:31.554Z",
+    "board:ceska-trebova": "2026-12-07T02:01:31.554Z",
+    "board:lanskroun": "2026-12-07T02:01:31.554Z",
+    "board:kraliky": "2026-12-07T02:01:31.554Z",
+    "board:vysoke-myto": "2026-12-07T02:01:31.554Z",
+    "board:lukova": "2026-12-07T02:01:31.554Z",
+    "board:tatenice": "2026-12-07T02:01:31.554Z",
+    "board:anenska-studanka": "2026-12-07T02:01:31.554Z",
     "board:okres-usti-nad-orlici": "2026-12-07T01:16:04.895Z"
   },
   "board:okres-usti-nad-orlici": [
