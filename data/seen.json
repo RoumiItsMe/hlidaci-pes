@@ -87,7 +87,7 @@
     "board:lanskroun": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 3,
+      "consecutiveFailures": 4,
       "failingSince": "2026-12-08T19:04:19.532Z"
     },
     "board:okres-usti-nad-orlici": {
@@ -111,19 +111,19 @@
     "board:lukova": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 3,
+      "consecutiveFailures": 4,
       "failingSince": "2026-12-08T19:06:02.569Z"
     },
     "board:tatenice": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 3,
+      "consecutiveFailures": 4,
       "failingSince": "2026-12-08T19:07:36.474Z"
     },
     "board:anenska-studanka": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 3,
+      "consecutiveFailures": 4,
       "failingSince": "2026-12-08T19:09:10.378Z"
     }
   },
@@ -815,6 +815,10 @@
     {
       "id": "6b1825f2f6c1fee5d60282c4",
       "price": 3410000
+    },
+    {
+      "id": "6b185dfe136968de3d0ad8a7",
+      "price": 2495000
     }
   ],
   "byty:realitymix": [
@@ -1169,6 +1173,10 @@
     {
       "id": "6565109",
       "price": 3120000
+    },
+    {
+      "id": "8782357",
+      "price": 2495000
     }
   ],
   "byty:bazos": [
@@ -3459,6 +3467,10 @@
     {
       "fingerprint": "3700000_70",
       "source": "Reality.iDNES.cz"
+    },
+    {
+      "fingerprint": "2495000_36",
+      "source": "Reality.iDNES.cz"
     }
   ],
   "pozemky-glamping:__fingerprints": [
@@ -5733,13 +5745,13 @@
     "OBAS1000AK79-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-08T19:31:36.639Z",
-    "board:letohrad": "2026-12-08T19:31:36.639Z",
-    "board:zamberk": "2026-12-08T19:31:36.639Z",
-    "board:ceska-trebova": "2026-12-08T19:31:36.639Z",
+    "board:usti-nad-orlici": "2026-12-08T19:46:17.719Z",
+    "board:letohrad": "2026-12-08T19:46:17.719Z",
+    "board:zamberk": "2026-12-08T19:46:17.719Z",
+    "board:ceska-trebova": "2026-12-08T19:46:17.719Z",
     "board:lanskroun": "2026-12-08T18:46:22.368Z",
-    "board:kraliky": "2026-12-08T19:31:36.639Z",
-    "board:vysoke-myto": "2026-12-08T19:31:36.639Z",
+    "board:kraliky": "2026-12-08T19:46:17.719Z",
+    "board:vysoke-myto": "2026-12-08T19:46:17.719Z",
     "board:lukova": "2026-12-08T18:46:22.368Z",
     "board:tatenice": "2026-12-08T18:46:22.368Z",
     "board:anenska-studanka": "2026-12-08T18:46:22.368Z",
