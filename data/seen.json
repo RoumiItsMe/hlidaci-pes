@@ -87,7 +87,7 @@
     "board:lanskroun": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 2,
+      "consecutiveFailures": 3,
       "failingSince": "2026-12-08T22:33:37.992Z"
     },
     "board:okres-usti-nad-orlici": {
@@ -109,10 +109,10 @@
       "failingSince": null
     },
     "board:lukova": {
-      "failing": true,
+      "failing": false,
       "lastAlertAt": null,
-      "consecutiveFailures": 8,
-      "failingSince": "2026-12-08T21:06:01.840Z"
+      "consecutiveFailures": 0,
+      "failingSince": null
     },
     "board:tatenice": {
       "failing": false,
@@ -121,10 +121,10 @@
       "failingSince": null
     },
     "board:anenska-studanka": {
-      "failing": true,
+      "failing": false,
       "lastAlertAt": null,
-      "consecutiveFailures": 2,
-      "failingSince": "2026-12-08T22:38:28.304Z"
+      "consecutiveFailures": 0,
+      "failingSince": null
     }
   },
   "byty:sreality": [
@@ -5753,16 +5753,16 @@
     "OBAS1000AK79-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-08T22:45:59.519Z",
-    "board:letohrad": "2026-12-08T22:45:59.519Z",
-    "board:zamberk": "2026-12-08T22:45:59.519Z",
-    "board:ceska-trebova": "2026-12-08T22:45:59.519Z",
+    "board:usti-nad-orlici": "2026-12-08T23:01:29.430Z",
+    "board:letohrad": "2026-12-08T23:01:29.430Z",
+    "board:zamberk": "2026-12-08T23:01:29.430Z",
+    "board:ceska-trebova": "2026-12-08T23:01:29.430Z",
     "board:lanskroun": "2026-12-08T22:16:03.009Z",
-    "board:kraliky": "2026-12-08T22:45:59.519Z",
-    "board:vysoke-myto": "2026-12-08T22:45:59.519Z",
-    "board:lukova": "2026-12-08T20:46:08.209Z",
-    "board:tatenice": "2026-12-08T22:45:59.519Z",
-    "board:anenska-studanka": "2026-12-08T22:16:03.009Z",
+    "board:kraliky": "2026-12-08T23:01:29.430Z",
+    "board:vysoke-myto": "2026-12-08T23:01:29.430Z",
+    "board:lukova": "2026-12-08T23:01:29.430Z",
+    "board:tatenice": "2026-12-08T23:01:29.430Z",
+    "board:anenska-studanka": "2026-12-08T23:01:29.430Z",
     "board:okres-usti-nad-orlici": "2026-12-08T22:16:03.009Z"
   },
   "board:okres-usti-nad-orlici": [
