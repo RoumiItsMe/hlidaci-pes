@@ -811,6 +811,10 @@
     {
       "id": "6b12af102a21dcefa20d5af5",
       "price": 3700000
+    },
+    {
+      "id": "6b1825f2f6c1fee5d60282c4",
+      "price": 3410000
     }
   ],
   "byty:realitymix": [
@@ -5728,16 +5732,16 @@
     "OBAS1000AK79-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-08T15:33:12.232Z",
-    "board:letohrad": "2026-12-08T15:33:12.232Z",
-    "board:zamberk": "2026-12-08T15:33:12.232Z",
-    "board:ceska-trebova": "2026-12-08T15:33:12.232Z",
-    "board:lanskroun": "2026-12-08T15:33:12.232Z",
-    "board:kraliky": "2026-12-08T15:33:12.232Z",
-    "board:vysoke-myto": "2026-12-08T15:33:12.232Z",
-    "board:lukova": "2026-12-08T15:33:12.232Z",
-    "board:tatenice": "2026-12-08T15:33:12.232Z",
-    "board:anenska-studanka": "2026-12-08T15:33:12.232Z",
+    "board:usti-nad-orlici": "2026-12-08T15:47:15.556Z",
+    "board:letohrad": "2026-12-08T15:47:15.556Z",
+    "board:zamberk": "2026-12-08T15:47:15.556Z",
+    "board:ceska-trebova": "2026-12-08T15:47:15.556Z",
+    "board:lanskroun": "2026-12-08T15:47:15.556Z",
+    "board:kraliky": "2026-12-08T15:47:15.556Z",
+    "board:vysoke-myto": "2026-12-08T15:47:15.556Z",
+    "board:lukova": "2026-12-08T15:47:15.556Z",
+    "board:tatenice": "2026-12-08T15:47:15.556Z",
+    "board:anenska-studanka": "2026-12-08T15:47:15.556Z",
     "board:okres-usti-nad-orlici": "2026-12-08T15:33:12.232Z"
   },
   "board:okres-usti-nad-orlici": [
