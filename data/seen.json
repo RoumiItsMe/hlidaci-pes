@@ -85,10 +85,10 @@
       "failingSince": null
     },
     "board:lanskroun": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-08T22:33:37.992Z"
     },
     "board:okres-usti-nad-orlici": {
       "failing": false,
@@ -111,20 +111,20 @@
     "board:lukova": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "failingSince": "2026-12-08T21:06:01.840Z"
     },
     "board:tatenice": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-08T22:36:54.400Z"
     },
     "board:anenska-studanka": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-08T22:38:28.304Z"
     }
   },
   "byty:sreality": [
@@ -5753,13 +5753,13 @@
     "OBAS1000AK79-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-08T22:16:03.009Z",
-    "board:letohrad": "2026-12-08T22:16:03.009Z",
-    "board:zamberk": "2026-12-08T22:16:03.009Z",
-    "board:ceska-trebova": "2026-12-08T22:16:03.009Z",
+    "board:usti-nad-orlici": "2026-12-08T22:31:11.357Z",
+    "board:letohrad": "2026-12-08T22:31:11.357Z",
+    "board:zamberk": "2026-12-08T22:31:11.357Z",
+    "board:ceska-trebova": "2026-12-08T22:31:11.357Z",
     "board:lanskroun": "2026-12-08T22:16:03.009Z",
-    "board:kraliky": "2026-12-08T22:16:03.009Z",
-    "board:vysoke-myto": "2026-12-08T22:16:03.009Z",
+    "board:kraliky": "2026-12-08T22:31:11.357Z",
+    "board:vysoke-myto": "2026-12-08T22:31:11.357Z",
     "board:lukova": "2026-12-08T20:46:08.209Z",
     "board:tatenice": "2026-12-08T22:16:03.009Z",
     "board:anenska-studanka": "2026-12-08T22:16:03.009Z",
