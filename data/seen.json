@@ -13,10 +13,10 @@
       "failingSince": null
     },
     "byty:idnes": {
-      "failing": true,
+      "failing": false,
       "lastAlertAt": null,
-      "consecutiveFailures": 2,
-      "failingSince": "2026-12-09T09:02:28.884Z"
+      "consecutiveFailures": 0,
+      "failingSince": null
     },
     "byty:realitymix": {
       "failing": false,
@@ -85,10 +85,10 @@
       "failingSince": null
     },
     "board:lanskroun": {
-      "failing": true,
+      "failing": false,
       "lastAlertAt": null,
-      "consecutiveFailures": 5,
-      "failingSince": "2026-12-09T08:18:52.382Z"
+      "consecutiveFailures": 0,
+      "failingSince": null
     },
     "board:okres-usti-nad-orlici": {
       "failing": false,
@@ -111,20 +111,20 @@
     "board:lukova": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 2,
+      "consecutiveFailures": 3,
       "failingSince": "2026-12-09T09:07:17.208Z"
     },
     "board:tatenice": {
-      "failing": true,
+      "failing": false,
       "lastAlertAt": null,
-      "consecutiveFailures": 2,
-      "failingSince": "2026-12-09T09:08:51.111Z"
+      "consecutiveFailures": 0,
+      "failingSince": null
     },
     "board:anenska-studanka": {
-      "failing": true,
+      "failing": false,
       "lastAlertAt": null,
-      "consecutiveFailures": 2,
-      "failingSince": "2026-12-09T09:10:25.020Z"
+      "consecutiveFailures": 0,
+      "failingSince": null
     }
   },
   "byty:sreality": [
@@ -266,7 +266,7 @@
     },
     {
       "id": "3967357004",
-      "price": 2490000
+      "price": 2390000
     },
     {
       "id": "2839351372",
@@ -5283,7 +5283,10 @@
     "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337078",
     "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337045",
     "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337035",
-    "e41441268"
+    "e41441268",
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337125",
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337188",
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337197"
   ],
   "board:vysoke-myto": [
     "https://www.vysoke-myto.cz/uredni-deska/vv-oop-stanoveni-pup-na-sil-ii-a-iii-tr-v-pusobnosti-orp-vysoke-myto-v-ramci-poradani-cyklistickeho-zavodu-letape-czech-republic-by-tour-de-france-pardubice/",
@@ -5774,16 +5777,16 @@
     "OBAS1000AK79-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-09T09:17:37.529Z",
-    "board:letohrad": "2026-12-09T09:17:37.529Z",
-    "board:zamberk": "2026-12-09T09:17:37.529Z",
-    "board:ceska-trebova": "2026-12-09T09:17:37.529Z",
-    "board:lanskroun": "2026-12-09T08:01:38.917Z",
-    "board:kraliky": "2026-12-09T09:17:37.529Z",
-    "board:vysoke-myto": "2026-12-09T09:17:37.529Z",
+    "board:usti-nad-orlici": "2026-12-09T09:31:40.002Z",
+    "board:letohrad": "2026-12-09T09:31:40.002Z",
+    "board:zamberk": "2026-12-09T09:31:40.002Z",
+    "board:ceska-trebova": "2026-12-09T09:31:40.002Z",
+    "board:lanskroun": "2026-12-09T09:31:40.002Z",
+    "board:kraliky": "2026-12-09T09:31:40.002Z",
+    "board:vysoke-myto": "2026-12-09T09:31:40.002Z",
     "board:lukova": "2026-12-09T08:46:55.908Z",
-    "board:tatenice": "2026-12-09T08:46:55.908Z",
-    "board:anenska-studanka": "2026-12-09T08:46:55.908Z",
+    "board:tatenice": "2026-12-09T09:31:40.002Z",
+    "board:anenska-studanka": "2026-12-09T09:31:40.002Z",
     "board:okres-usti-nad-orlici": "2026-12-09T09:17:37.529Z"
   },
   "board:okres-usti-nad-orlici": [
