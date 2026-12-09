@@ -13,10 +13,10 @@
       "failingSince": null
     },
     "byty:idnes": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-09T08:32:28.037Z"
     },
     "byty:realitymix": {
       "failing": false,
@@ -87,7 +87,7 @@
     "board:lanskroun": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "failingSince": "2026-12-09T08:18:52.382Z"
     },
     "board:okres-usti-nad-orlici": {
@@ -109,15 +109,15 @@
       "failingSince": null
     },
     "board:lukova": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-09T08:37:10.267Z"
     },
     "board:tatenice": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "failingSince": "2026-12-09T08:19:47.420Z"
     },
     "board:anenska-studanka": {
@@ -1068,7 +1068,7 @@
     },
     {
       "id": "8738419",
-      "price": 2750000
+      "price": 2590000
     },
     {
       "id": "8637935",
@@ -1763,6 +1763,10 @@
     {
       "id": "227522353",
       "price": null
+    },
+    {
+      "id": "227528990",
+      "price": 2590000
     }
   ],
   "pozemky-glamping:sreality": [
@@ -3487,6 +3491,10 @@
     {
       "fingerprint": "2495000_36",
       "source": "Reality.iDNES.cz"
+    },
+    {
+      "fingerprint": "2590000_52",
+      "source": "RealityMIX.cz"
     }
   ],
   "pozemky-glamping:__fingerprints": [
@@ -5762,16 +5770,16 @@
     "OBAS1000AK79-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-09T08:16:22.486Z",
-    "board:letohrad": "2026-12-09T08:16:22.486Z",
-    "board:zamberk": "2026-12-09T08:16:22.486Z",
-    "board:ceska-trebova": "2026-12-09T08:16:22.486Z",
+    "board:usti-nad-orlici": "2026-12-09T08:33:00.790Z",
+    "board:letohrad": "2026-12-09T08:33:00.790Z",
+    "board:zamberk": "2026-12-09T08:33:00.790Z",
+    "board:ceska-trebova": "2026-12-09T08:33:00.790Z",
     "board:lanskroun": "2026-12-09T08:01:38.917Z",
-    "board:kraliky": "2026-12-09T08:16:22.486Z",
-    "board:vysoke-myto": "2026-12-09T08:16:22.486Z",
+    "board:kraliky": "2026-12-09T08:33:00.790Z",
+    "board:vysoke-myto": "2026-12-09T08:33:00.790Z",
     "board:lukova": "2026-12-09T08:16:22.486Z",
     "board:tatenice": "2026-12-09T08:01:38.917Z",
-    "board:anenska-studanka": "2026-12-09T08:16:22.486Z",
+    "board:anenska-studanka": "2026-12-09T08:33:00.790Z",
     "board:okres-usti-nad-orlici": "2026-12-09T08:16:22.486Z"
   },
   "board:okres-usti-nad-orlici": [
@@ -5839,6 +5847,13 @@
     "e41507746",
     "e41507745"
   ],
-  "byty:__changes": [],
+  "byty:__changes": [
+    {
+      "key": "2750000>2590000",
+      "source": "realitymix",
+      "sourceLabel": "RealityMIX.cz",
+      "at": "2026-12-09T08:32:30.353Z"
+    }
+  ],
   "pozemky-glamping:__changes": []
 }
