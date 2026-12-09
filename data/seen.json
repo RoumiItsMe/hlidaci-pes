@@ -13,10 +13,10 @@
       "failingSince": null
     },
     "byty:idnes": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-09T09:02:28.884Z"
     },
     "byty:realitymix": {
       "failing": false,
@@ -87,7 +87,7 @@
     "board:lanskroun": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 3,
+      "consecutiveFailures": 4,
       "failingSince": "2026-12-09T08:18:52.382Z"
     },
     "board:okres-usti-nad-orlici": {
@@ -109,22 +109,22 @@
       "failingSince": null
     },
     "board:lukova": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-09T09:07:17.208Z"
     },
     "board:tatenice": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-09T09:08:51.111Z"
     },
     "board:anenska-studanka": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-09T09:10:25.020Z"
     }
   },
   "byty:sreality": [
@@ -5774,13 +5774,13 @@
     "OBAS1000AK79-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-09T08:46:55.908Z",
-    "board:letohrad": "2026-12-09T08:46:55.908Z",
-    "board:zamberk": "2026-12-09T08:46:55.908Z",
-    "board:ceska-trebova": "2026-12-09T08:46:55.908Z",
+    "board:usti-nad-orlici": "2026-12-09T09:03:07.312Z",
+    "board:letohrad": "2026-12-09T09:03:07.312Z",
+    "board:zamberk": "2026-12-09T09:03:07.312Z",
+    "board:ceska-trebova": "2026-12-09T09:03:07.312Z",
     "board:lanskroun": "2026-12-09T08:01:38.917Z",
-    "board:kraliky": "2026-12-09T08:46:55.908Z",
-    "board:vysoke-myto": "2026-12-09T08:46:55.908Z",
+    "board:kraliky": "2026-12-09T09:03:07.312Z",
+    "board:vysoke-myto": "2026-12-09T09:03:07.312Z",
     "board:lukova": "2026-12-09T08:46:55.908Z",
     "board:tatenice": "2026-12-09T08:46:55.908Z",
     "board:anenska-studanka": "2026-12-09T08:46:55.908Z",
