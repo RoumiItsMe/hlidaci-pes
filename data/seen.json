@@ -1,10 +1,10 @@
 {
   "__health": {
     "byty:sreality": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-10T08:45:45.088Z"
     },
     "byty:bezrealitky": {
       "failing": false,
@@ -31,10 +31,10 @@
       "failingSince": null
     },
     "pozemky-glamping:sreality": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-10T08:46:00.776Z"
     },
     "pozemky-glamping:bezrealitky": {
       "failing": false,
@@ -1104,7 +1104,7 @@
     },
     {
       "id": "8749417",
-      "price": 3499000
+      "price": 3299000
     },
     {
       "id": "8751053",
@@ -5816,16 +5816,16 @@
     "OBAS1000AKIQ-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-10T08:31:24.080Z",
-    "board:letohrad": "2026-12-10T08:31:24.080Z",
-    "board:zamberk": "2026-12-10T08:31:24.080Z",
-    "board:ceska-trebova": "2026-12-10T08:31:24.080Z",
-    "board:lanskroun": "2026-12-10T08:31:24.080Z",
-    "board:kraliky": "2026-12-10T08:31:24.080Z",
-    "board:vysoke-myto": "2026-12-10T08:31:24.080Z",
-    "board:lukova": "2026-12-10T08:31:24.080Z",
-    "board:tatenice": "2026-12-10T08:31:24.080Z",
-    "board:anenska-studanka": "2026-12-10T08:31:24.080Z",
+    "board:usti-nad-orlici": "2026-12-10T08:46:08.424Z",
+    "board:letohrad": "2026-12-10T08:46:08.424Z",
+    "board:zamberk": "2026-12-10T08:46:08.424Z",
+    "board:ceska-trebova": "2026-12-10T08:46:08.424Z",
+    "board:lanskroun": "2026-12-10T08:46:08.424Z",
+    "board:kraliky": "2026-12-10T08:46:08.424Z",
+    "board:vysoke-myto": "2026-12-10T08:46:08.424Z",
+    "board:lukova": "2026-12-10T08:46:08.424Z",
+    "board:tatenice": "2026-12-10T08:46:08.424Z",
+    "board:anenska-studanka": "2026-12-10T08:46:08.424Z",
     "board:okres-usti-nad-orlici": "2026-12-10T08:01:44.833Z"
   },
   "board:okres-usti-nad-orlici": [
