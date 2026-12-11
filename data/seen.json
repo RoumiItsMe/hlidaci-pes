@@ -870,7 +870,7 @@
     },
     {
       "id": "6b1bd44ee239ea180808eddf",
-      "price": 3590000
+      "price": 3690000
     },
     {
       "id": "6b1bd99f31565538670c9877",
@@ -1850,7 +1850,7 @@
     },
     {
       "id": "227613489",
-      "price": 3590000
+      "price": 3690000
     },
     {
       "id": "227612828",
@@ -3635,6 +3635,10 @@
     {
       "fingerprint": "3640000_79",
       "source": "RealityMIX.cz"
+    },
+    {
+      "fingerprint": "3690000_36",
+      "source": "Reality.iDNES.cz"
     }
   ],
   "pozemky-glamping:__fingerprints": [
@@ -4394,7 +4398,8 @@
     "12361",
     "12360",
     "12362",
-    "12363"
+    "12363",
+    "12364"
   ],
   "board:letohrad": [
     "d-74944",
@@ -5940,16 +5945,16 @@
     "OBAS1000ALJE-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-11T12:46:05.125Z",
-    "board:letohrad": "2026-12-11T12:46:05.125Z",
-    "board:zamberk": "2026-12-11T12:46:05.125Z",
-    "board:ceska-trebova": "2026-12-11T12:46:05.125Z",
-    "board:lanskroun": "2026-12-11T12:46:05.125Z",
-    "board:kraliky": "2026-12-11T12:46:05.125Z",
-    "board:vysoke-myto": "2026-12-11T12:46:05.125Z",
-    "board:lukova": "2026-12-11T12:46:05.125Z",
-    "board:tatenice": "2026-12-11T12:46:05.125Z",
-    "board:anenska-studanka": "2026-12-11T12:46:05.125Z",
+    "board:usti-nad-orlici": "2026-12-11T13:01:34.252Z",
+    "board:letohrad": "2026-12-11T13:01:34.252Z",
+    "board:zamberk": "2026-12-11T13:01:34.252Z",
+    "board:ceska-trebova": "2026-12-11T13:01:34.252Z",
+    "board:lanskroun": "2026-12-11T13:01:34.252Z",
+    "board:kraliky": "2026-12-11T13:01:34.252Z",
+    "board:vysoke-myto": "2026-12-11T13:01:34.252Z",
+    "board:lukova": "2026-12-11T13:01:34.252Z",
+    "board:tatenice": "2026-12-11T13:01:34.252Z",
+    "board:anenska-studanka": "2026-12-11T13:01:34.252Z",
     "board:okres-usti-nad-orlici": "2026-12-11T12:46:05.125Z"
   },
   "board:okres-usti-nad-orlici": [
@@ -6023,6 +6028,12 @@
       "source": "realitymix",
       "sourceLabel": "RealityMIX.cz",
       "at": "2026-12-09T08:32:30.353Z"
+    },
+    {
+      "key": "3590000>3690000",
+      "source": "idnes",
+      "sourceLabel": "Reality.iDNES.cz",
+      "at": "2026-12-11T13:01:19.012Z"
     }
   ],
   "pozemky-glamping:__changes": [
