@@ -1248,7 +1248,7 @@
     },
     {
       "id": "8784793",
-      "price": 3590000
+      "price": 3690000
     },
     {
       "id": "8784835",
@@ -5729,7 +5729,8 @@
     "https://www.vysoke-myto.cz/uredni-deska/oznameni-o-zjistovani-prubehu-hranic-pozemku-pro-kopu-vysoke-myto/",
     "https://www.vysoke-myto.cz/uredni-deska/opatreni-stanoveni-azzu-navrh-na-stanoveni-zaplavoveho-uzemi-vcetne-vymezeni-aktivni-zony/",
     "https://www.vysoke-myto.cz/uredni-deska/vyberove-rizeni-ceska-trebova-jednatel-vodarenska-spolecnost-ceska-trebova-s-r-o/",
-    "https://www.vysoke-myto.cz/uredni-deska/vyzva-k-prevzeti-pisemnosti-nahornyi-oleksii/"
+    "https://www.vysoke-myto.cz/uredni-deska/vyzva-k-prevzeti-pisemnosti-nahornyi-oleksii/",
+    "https://www.vysoke-myto.cz/uredni-deska/vv-zverejneni-navrhu-opatreni-obecne-povahy-pro-stanoveni-mistni-upravy-provozu-na-mistni-komunikaci-v-ulici-odbojarska-ve-vysokem-myte/"
   ],
   "board:lukova": [
     "OBLK1000C9TL-0",
@@ -5945,16 +5946,16 @@
     "OBAS1000ALJE-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-11T13:01:34.252Z",
-    "board:letohrad": "2026-12-11T13:01:34.252Z",
-    "board:zamberk": "2026-12-11T13:01:34.252Z",
-    "board:ceska-trebova": "2026-12-11T13:01:34.252Z",
-    "board:lanskroun": "2026-12-11T13:01:34.252Z",
-    "board:kraliky": "2026-12-11T13:01:34.252Z",
-    "board:vysoke-myto": "2026-12-11T13:01:34.252Z",
-    "board:lukova": "2026-12-11T13:01:34.252Z",
-    "board:tatenice": "2026-12-11T13:01:34.252Z",
-    "board:anenska-studanka": "2026-12-11T13:01:34.252Z",
+    "board:usti-nad-orlici": "2026-12-11T13:16:04.784Z",
+    "board:letohrad": "2026-12-11T13:16:04.784Z",
+    "board:zamberk": "2026-12-11T13:16:04.784Z",
+    "board:ceska-trebova": "2026-12-11T13:16:04.784Z",
+    "board:lanskroun": "2026-12-11T13:16:04.784Z",
+    "board:kraliky": "2026-12-11T13:16:04.784Z",
+    "board:vysoke-myto": "2026-12-11T13:16:04.784Z",
+    "board:lukova": "2026-12-11T13:16:04.784Z",
+    "board:tatenice": "2026-12-11T13:16:04.784Z",
+    "board:anenska-studanka": "2026-12-11T13:16:04.784Z",
     "board:okres-usti-nad-orlici": "2026-12-11T12:46:05.125Z"
   },
   "board:okres-usti-nad-orlici": [
