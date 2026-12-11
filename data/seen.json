@@ -5618,7 +5618,8 @@
     "https://www.vysoke-myto.cz/uredni-deska/informace-o-konani-zasedani-zastupitelstva-mesta-vysokeho-myta-16-12-2026/",
     "https://www.vysoke-myto.cz/uredni-deska/oznameni-o-zjistovani-prubehu-hranic-pozemku-pro-kopu-vysoke-myto/",
     "https://www.vysoke-myto.cz/uredni-deska/opatreni-stanoveni-azzu-navrh-na-stanoveni-zaplavoveho-uzemi-vcetne-vymezeni-aktivni-zony/",
-    "https://www.vysoke-myto.cz/uredni-deska/vyberove-rizeni-ceska-trebova-jednatel-vodarenska-spolecnost-ceska-trebova-s-r-o/"
+    "https://www.vysoke-myto.cz/uredni-deska/vyberove-rizeni-ceska-trebova-jednatel-vodarenska-spolecnost-ceska-trebova-s-r-o/",
+    "https://www.vysoke-myto.cz/uredni-deska/vyzva-k-prevzeti-pisemnosti-nahornyi-oleksii/"
   ],
   "board:lukova": [
     "OBLK1000C9TL-0",
@@ -5831,16 +5832,16 @@
     "OBAS1000ALJE-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-11T08:01:37.418Z",
-    "board:letohrad": "2026-12-11T08:01:37.418Z",
-    "board:zamberk": "2026-12-11T08:01:37.418Z",
-    "board:ceska-trebova": "2026-12-11T08:01:37.418Z",
-    "board:lanskroun": "2026-12-11T08:01:37.418Z",
-    "board:kraliky": "2026-12-11T08:01:37.418Z",
-    "board:vysoke-myto": "2026-12-11T08:01:37.418Z",
-    "board:lukova": "2026-12-11T08:01:37.418Z",
-    "board:tatenice": "2026-12-11T08:01:37.418Z",
-    "board:anenska-studanka": "2026-12-11T08:01:37.418Z",
+    "board:usti-nad-orlici": "2026-12-11T08:16:17.751Z",
+    "board:letohrad": "2026-12-11T08:16:17.751Z",
+    "board:zamberk": "2026-12-11T08:16:17.751Z",
+    "board:ceska-trebova": "2026-12-11T08:16:17.751Z",
+    "board:lanskroun": "2026-12-11T08:16:17.751Z",
+    "board:kraliky": "2026-12-11T08:16:17.751Z",
+    "board:vysoke-myto": "2026-12-11T08:16:17.751Z",
+    "board:lukova": "2026-12-11T08:16:17.751Z",
+    "board:tatenice": "2026-12-11T08:16:17.751Z",
+    "board:anenska-studanka": "2026-12-11T08:16:17.751Z",
     "board:okres-usti-nad-orlici": "2026-12-11T07:16:20.148Z"
   },
   "board:okres-usti-nad-orlici": [
