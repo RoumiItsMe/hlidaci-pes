@@ -451,6 +451,10 @@
     {
       "id": "3580190796",
       "price": 3950000
+    },
+    {
+      "id": "2272616524",
+      "price": 2990000
     }
   ],
   "byty:bezrealitky": [
@@ -851,6 +855,10 @@
     {
       "id": "6b1bbca9052b44a7e607e57a",
       "price": 3950000
+    },
+    {
+      "id": "6b1bcb436832805bdf0226c7",
+      "price": 2990000
     }
   ],
   "byty:realitymix": [
@@ -1217,6 +1225,10 @@
     {
       "id": "8784689",
       "price": 3590000
+    },
+    {
+      "id": "8784753",
+      "price": 2990000
     }
   ],
   "byty:bazos": [
@@ -1819,6 +1831,10 @@
     {
       "id": "227612828",
       "price": 3950000
+    },
+    {
+      "id": "227616158",
+      "price": 2990000
     }
   ],
   "pozemky-glamping:sreality": [
@@ -3575,6 +3591,10 @@
     {
       "fingerprint": "3590000_65",
       "source": "RealityMIX.cz"
+    },
+    {
+      "fingerprint": "2990000_35",
+      "source": "Sreality.cz"
     }
   ],
   "pozemky-glamping:__fingerprints": [
@@ -5876,16 +5896,16 @@
     "OBAS1000ALJE-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-11T10:01:37.018Z",
-    "board:letohrad": "2026-12-11T10:01:37.018Z",
-    "board:zamberk": "2026-12-11T10:01:37.018Z",
-    "board:ceska-trebova": "2026-12-11T10:01:37.018Z",
-    "board:lanskroun": "2026-12-11T10:01:37.018Z",
-    "board:kraliky": "2026-12-11T10:01:37.018Z",
-    "board:vysoke-myto": "2026-12-11T10:01:37.018Z",
-    "board:lukova": "2026-12-11T10:01:37.018Z",
-    "board:tatenice": "2026-12-11T10:01:37.018Z",
-    "board:anenska-studanka": "2026-12-11T10:01:37.018Z",
+    "board:usti-nad-orlici": "2026-12-11T10:17:12.485Z",
+    "board:letohrad": "2026-12-11T10:17:12.485Z",
+    "board:zamberk": "2026-12-11T10:17:12.485Z",
+    "board:ceska-trebova": "2026-12-11T10:17:12.485Z",
+    "board:lanskroun": "2026-12-11T10:17:12.485Z",
+    "board:kraliky": "2026-12-11T10:17:12.485Z",
+    "board:vysoke-myto": "2026-12-11T10:17:12.485Z",
+    "board:lukova": "2026-12-11T10:17:12.485Z",
+    "board:tatenice": "2026-12-11T10:17:12.485Z",
+    "board:anenska-studanka": "2026-12-11T10:17:12.485Z",
     "board:okres-usti-nad-orlici": "2026-12-11T09:31:30.515Z"
   },
   "board:okres-usti-nad-orlici": [
