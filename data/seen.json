@@ -105,7 +105,7 @@
     "board:vysoke-myto": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 8,
+      "consecutiveFailures": 9,
       "failingSince": "2026-12-12T04:02:31.610Z"
     },
     "board:lukova": {
