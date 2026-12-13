@@ -5473,7 +5473,10 @@
     "e41441268",
     "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337125",
     "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337188",
-    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337197"
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337197",
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337339",
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337355",
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337294"
   ],
   "board:vysoke-myto": [
     "https://www.vysoke-myto.cz/uredni-deska/vv-oop-stanoveni-pup-na-sil-ii-a-iii-tr-v-pusobnosti-orp-vysoke-myto-v-ramci-poradani-cyklistickeho-zavodu-letape-czech-republic-by-tour-de-france-pardubice/",
@@ -5978,17 +5981,17 @@
     "OBAS1000ALJE-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-13T08:46:05.899Z",
-    "board:letohrad": "2026-12-13T08:46:05.899Z",
-    "board:zamberk": "2026-12-13T08:46:05.899Z",
-    "board:ceska-trebova": "2026-12-13T08:46:05.899Z",
-    "board:lanskroun": "2026-12-13T08:46:05.899Z",
-    "board:kraliky": "2026-12-13T08:46:05.899Z",
-    "board:vysoke-myto": "2026-12-13T08:46:05.899Z",
-    "board:lukova": "2026-12-13T08:46:05.899Z",
-    "board:tatenice": "2026-12-13T08:46:05.899Z",
-    "board:anenska-studanka": "2026-12-13T08:46:05.899Z",
-    "board:okres-usti-nad-orlici": "2026-12-13T08:01:23.699Z"
+    "board:usti-nad-orlici": "2026-12-13T09:01:56.928Z",
+    "board:letohrad": "2026-12-13T09:01:56.928Z",
+    "board:zamberk": "2026-12-13T09:01:56.928Z",
+    "board:ceska-trebova": "2026-12-13T09:01:56.928Z",
+    "board:lanskroun": "2026-12-13T09:01:56.928Z",
+    "board:kraliky": "2026-12-13T09:01:56.928Z",
+    "board:vysoke-myto": "2026-12-13T09:01:56.928Z",
+    "board:lukova": "2026-12-13T09:01:56.928Z",
+    "board:tatenice": "2026-12-13T09:01:56.928Z",
+    "board:anenska-studanka": "2026-12-13T09:01:56.928Z",
+    "board:okres-usti-nad-orlici": "2026-12-13T09:01:56.928Z"
   },
   "board:okres-usti-nad-orlici": [
     "e33239062",
