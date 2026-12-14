@@ -5780,7 +5780,9 @@
     "https://www.vysoke-myto.cz/uredni-deska/opatreni-stanoveni-azzu-navrh-na-stanoveni-zaplavoveho-uzemi-vcetne-vymezeni-aktivni-zony/",
     "https://www.vysoke-myto.cz/uredni-deska/vyberove-rizeni-ceska-trebova-jednatel-vodarenska-spolecnost-ceska-trebova-s-r-o/",
     "https://www.vysoke-myto.cz/uredni-deska/vyzva-k-prevzeti-pisemnosti-nahornyi-oleksii/",
-    "https://www.vysoke-myto.cz/uredni-deska/vv-zverejneni-navrhu-opatreni-obecne-povahy-pro-stanoveni-mistni-upravy-provozu-na-mistni-komunikaci-v-ulici-odbojarska-ve-vysokem-myte/"
+    "https://www.vysoke-myto.cz/uredni-deska/vv-zverejneni-navrhu-opatreni-obecne-povahy-pro-stanoveni-mistni-upravy-provozu-na-mistni-komunikaci-v-ulici-odbojarska-ve-vysokem-myte/",
+    "https://www.vysoke-myto.cz/uredni-deska/oznameni-odberatelum-spolecnosti-vodovody-a-kanalizace-vysoke-myto-s-r-o-k-cenam-vodneho-a-stocneho-od-1-1-2027/",
+    "https://www.vysoke-myto.cz/uredni-deska/vv-oop-mup-na-i-35-stavby-d35-dzbanov-litomysl/"
   ],
   "board:lukova": [
     "OBLK1000C9TL-0",
@@ -5832,7 +5834,8 @@
     "OBLK1000D7Q1-0",
     "OBLK1000D7W7-0",
     "OBLK1000D88C-0",
-    "OBLK1000D86M-0"
+    "OBLK1000D86M-0",
+    "OBLK1000D914-0"
   ],
   "board:tatenice": [
     "OBTA1000A1D9-0",
@@ -5997,16 +6000,16 @@
     "OBAS1000ALJE-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-14T12:01:48.096Z",
-    "board:letohrad": "2026-12-14T12:01:48.096Z",
-    "board:zamberk": "2026-12-14T12:01:48.096Z",
-    "board:ceska-trebova": "2026-12-14T12:01:48.096Z",
-    "board:lanskroun": "2026-12-14T12:01:48.096Z",
-    "board:kraliky": "2026-12-14T12:01:48.096Z",
-    "board:vysoke-myto": "2026-12-14T12:01:48.096Z",
-    "board:lukova": "2026-12-14T12:01:48.096Z",
-    "board:tatenice": "2026-12-14T12:01:48.096Z",
-    "board:anenska-studanka": "2026-12-14T12:01:48.096Z",
+    "board:usti-nad-orlici": "2026-12-14T12:16:01.012Z",
+    "board:letohrad": "2026-12-14T12:16:01.012Z",
+    "board:zamberk": "2026-12-14T12:16:01.012Z",
+    "board:ceska-trebova": "2026-12-14T12:16:01.012Z",
+    "board:lanskroun": "2026-12-14T12:16:01.012Z",
+    "board:kraliky": "2026-12-14T12:16:01.012Z",
+    "board:vysoke-myto": "2026-12-14T12:16:01.012Z",
+    "board:lukova": "2026-12-14T12:16:01.012Z",
+    "board:tatenice": "2026-12-14T12:16:01.012Z",
+    "board:anenska-studanka": "2026-12-14T12:16:01.012Z",
     "board:okres-usti-nad-orlici": "2026-12-14T11:31:20.120Z"
   },
   "board:okres-usti-nad-orlici": [
