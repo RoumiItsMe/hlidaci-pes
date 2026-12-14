@@ -1,10 +1,10 @@
 {
   "__health": {
     "byty:sreality": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-14T10:01:12.325Z"
     },
     "byty:bezrealitky": {
       "failing": false,
@@ -31,10 +31,10 @@
       "failingSince": null
     },
     "pozemky-glamping:sreality": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-14T10:01:33.798Z"
     },
     "pozemky-glamping:bezrealitky": {
       "failing": false,
@@ -5988,16 +5988,16 @@
     "OBAS1000ALJE-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-14T09:46:15.257Z",
-    "board:letohrad": "2026-12-14T09:46:15.257Z",
-    "board:zamberk": "2026-12-14T09:46:15.257Z",
-    "board:ceska-trebova": "2026-12-14T09:46:15.257Z",
-    "board:lanskroun": "2026-12-14T09:46:15.257Z",
-    "board:kraliky": "2026-12-14T09:46:15.257Z",
-    "board:vysoke-myto": "2026-12-14T09:46:15.257Z",
-    "board:lukova": "2026-12-14T09:46:15.257Z",
-    "board:tatenice": "2026-12-14T09:46:15.257Z",
-    "board:anenska-studanka": "2026-12-14T09:46:15.257Z",
+    "board:usti-nad-orlici": "2026-12-14T10:01:44.888Z",
+    "board:letohrad": "2026-12-14T10:01:44.888Z",
+    "board:zamberk": "2026-12-14T10:01:44.888Z",
+    "board:ceska-trebova": "2026-12-14T10:01:44.888Z",
+    "board:lanskroun": "2026-12-14T10:01:44.888Z",
+    "board:kraliky": "2026-12-14T10:01:44.888Z",
+    "board:vysoke-myto": "2026-12-14T10:01:44.888Z",
+    "board:lukova": "2026-12-14T10:01:44.888Z",
+    "board:tatenice": "2026-12-14T10:01:44.888Z",
+    "board:anenska-studanka": "2026-12-14T10:01:44.888Z",
     "board:okres-usti-nad-orlici": "2026-12-14T09:02:07.863Z"
   },
   "board:okres-usti-nad-orlici": [
