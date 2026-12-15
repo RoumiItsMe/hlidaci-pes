@@ -5509,7 +5509,10 @@
     "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337197",
     "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337339",
     "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337355",
-    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337294"
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337294",
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337422",
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337300",
+    "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=337452"
   ],
   "board:vysoke-myto": [
     "https://www.vysoke-myto.cz/uredni-deska/vv-oop-stanoveni-pup-na-sil-ii-a-iii-tr-v-pusobnosti-orp-vysoke-myto-v-ramci-poradani-cyklistickeho-zavodu-letape-czech-republic-by-tour-de-france-pardubice/",
@@ -6020,16 +6023,16 @@
     "OBAS1000AMX9-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-15T20:01:27.955Z",
-    "board:letohrad": "2026-12-15T20:01:27.955Z",
-    "board:zamberk": "2026-12-15T20:01:27.955Z",
-    "board:ceska-trebova": "2026-12-15T20:01:27.955Z",
-    "board:lanskroun": "2026-12-15T20:01:27.955Z",
-    "board:kraliky": "2026-12-15T20:01:27.955Z",
-    "board:vysoke-myto": "2026-12-15T20:01:27.955Z",
-    "board:lukova": "2026-12-15T20:01:27.955Z",
-    "board:tatenice": "2026-12-15T20:01:27.955Z",
-    "board:anenska-studanka": "2026-12-15T20:01:27.955Z",
+    "board:usti-nad-orlici": "2026-12-15T20:15:59.654Z",
+    "board:letohrad": "2026-12-15T20:15:59.654Z",
+    "board:zamberk": "2026-12-15T20:15:59.654Z",
+    "board:ceska-trebova": "2026-12-15T20:15:59.654Z",
+    "board:lanskroun": "2026-12-15T20:15:59.654Z",
+    "board:kraliky": "2026-12-15T20:15:59.654Z",
+    "board:vysoke-myto": "2026-12-15T20:15:59.654Z",
+    "board:lukova": "2026-12-15T20:15:59.654Z",
+    "board:tatenice": "2026-12-15T20:15:59.654Z",
+    "board:anenska-studanka": "2026-12-15T20:15:59.654Z",
     "board:okres-usti-nad-orlici": "2026-12-15T20:01:27.955Z"
   },
   "board:okres-usti-nad-orlici": [
