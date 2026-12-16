@@ -467,6 +467,10 @@
     {
       "id": "145055820",
       "price": 3490000
+    },
+    {
+      "id": "660230220",
+      "price": 3199000
     }
   ],
   "byty:bezrealitky": [
@@ -1903,6 +1907,10 @@
     {
       "id": "227809870",
       "price": 3790000
+    },
+    {
+      "id": "227820704",
+      "price": 3199000
     }
   ],
   "pozemky-glamping:sreality": [
@@ -3703,6 +3711,10 @@
     {
       "fingerprint": "3790000_82",
       "source": "Bazoš.cz"
+    },
+    {
+      "fingerprint": "3199000_62",
+      "source": "Sreality.cz"
     }
   ],
   "pozemky-glamping:__fingerprints": [
@@ -5981,7 +5993,8 @@
     "OBTA1000AG2V-2",
     "OBTA1000AHIG-0",
     "OBTA1000AII9-0",
-    "OBTA1000AINK-0"
+    "OBTA1000AINK-0",
+    "OBTA1000AKRM-0"
   ],
   "board:anenska-studanka": [
     "OBAS1000A3FG-0",
@@ -6033,16 +6046,16 @@
     "OBAS1000AMX9-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-16T08:01:42.825Z",
-    "board:letohrad": "2026-12-16T08:01:42.825Z",
-    "board:zamberk": "2026-12-16T08:01:42.825Z",
-    "board:ceska-trebova": "2026-12-16T08:01:42.825Z",
-    "board:lanskroun": "2026-12-16T08:01:42.825Z",
-    "board:kraliky": "2026-12-16T08:01:42.825Z",
-    "board:vysoke-myto": "2026-12-16T08:01:42.825Z",
-    "board:lukova": "2026-12-16T08:01:42.825Z",
-    "board:tatenice": "2026-12-16T08:01:42.825Z",
-    "board:anenska-studanka": "2026-12-16T08:01:42.825Z",
+    "board:usti-nad-orlici": "2026-12-16T08:16:08.078Z",
+    "board:letohrad": "2026-12-16T08:16:08.078Z",
+    "board:zamberk": "2026-12-16T08:16:08.078Z",
+    "board:ceska-trebova": "2026-12-16T08:16:08.078Z",
+    "board:lanskroun": "2026-12-16T08:16:08.078Z",
+    "board:kraliky": "2026-12-16T08:16:08.078Z",
+    "board:vysoke-myto": "2026-12-16T08:16:08.078Z",
+    "board:lukova": "2026-12-16T08:16:08.078Z",
+    "board:tatenice": "2026-12-16T08:16:08.078Z",
+    "board:anenska-studanka": "2026-12-16T08:16:08.078Z",
     "board:okres-usti-nad-orlici": "2026-12-16T08:01:42.825Z"
   },
   "board:okres-usti-nad-orlici": [
