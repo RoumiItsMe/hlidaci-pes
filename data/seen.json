@@ -5857,7 +5857,8 @@
     "https://www.vysoke-myto.cz/uredni-deska/vv-zverejneni-navrhu-opatreni-obecne-povahy-pro-stanoveni-mistni-upravy-provozu-na-mistni-komunikaci-v-ulici-odbojarska-ve-vysokem-myte/",
     "https://www.vysoke-myto.cz/uredni-deska/oznameni-odberatelum-spolecnosti-vodovody-a-kanalizace-vysoke-myto-s-r-o-k-cenam-vodneho-a-stocneho-od-1-1-2027/",
     "https://www.vysoke-myto.cz/uredni-deska/vv-oop-mup-na-i-35-stavby-d35-dzbanov-litomysl/",
-    "https://www.vysoke-myto.cz/uredni-deska/vv-oop-stanoveni-mistni-upravy-provozu-na-pozemnich-komunikacich-v-obci-sruby/"
+    "https://www.vysoke-myto.cz/uredni-deska/vv-oop-stanoveni-mistni-upravy-provozu-na-pozemnich-komunikacich-v-obci-sruby/",
+    "https://www.vysoke-myto.cz/uredni-deska/jednotne-environmentalni-stanovisko-rozsireni-komercnich-prostoru-u-c-p-1898/"
   ],
   "board:lukova": [
     "OBLK1000C9TL-0",
@@ -6079,16 +6080,16 @@
     "OBAS1000AMX9-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-17T14:01:43.064Z",
-    "board:letohrad": "2026-12-17T14:01:43.064Z",
-    "board:zamberk": "2026-12-17T14:01:43.064Z",
-    "board:ceska-trebova": "2026-12-17T14:01:43.064Z",
-    "board:lanskroun": "2026-12-17T14:01:43.064Z",
-    "board:kraliky": "2026-12-17T14:01:43.064Z",
-    "board:vysoke-myto": "2026-12-17T14:01:43.064Z",
-    "board:lukova": "2026-12-17T14:01:43.064Z",
-    "board:tatenice": "2026-12-17T14:01:43.064Z",
-    "board:anenska-studanka": "2026-12-17T14:01:43.064Z",
+    "board:usti-nad-orlici": "2026-12-17T14:16:14.472Z",
+    "board:letohrad": "2026-12-17T14:16:14.472Z",
+    "board:zamberk": "2026-12-17T14:16:14.472Z",
+    "board:ceska-trebova": "2026-12-17T14:16:14.472Z",
+    "board:lanskroun": "2026-12-17T14:16:14.472Z",
+    "board:kraliky": "2026-12-17T14:16:14.472Z",
+    "board:vysoke-myto": "2026-12-17T14:16:14.472Z",
+    "board:lukova": "2026-12-17T14:16:14.472Z",
+    "board:tatenice": "2026-12-17T14:16:14.472Z",
+    "board:anenska-studanka": "2026-12-17T14:16:14.472Z",
     "board:okres-usti-nad-orlici": "2026-12-17T13:46:08.246Z"
   },
   "board:okres-usti-nad-orlici": [
