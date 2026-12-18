@@ -5863,7 +5863,8 @@
     "https://www.vysoke-myto.cz/uredni-deska/oznameni-odberatelum-spolecnosti-vodovody-a-kanalizace-vysoke-myto-s-r-o-k-cenam-vodneho-a-stocneho-od-1-1-2027/",
     "https://www.vysoke-myto.cz/uredni-deska/vv-oop-mup-na-i-35-stavby-d35-dzbanov-litomysl/",
     "https://www.vysoke-myto.cz/uredni-deska/vv-oop-stanoveni-mistni-upravy-provozu-na-pozemnich-komunikacich-v-obci-sruby/",
-    "https://www.vysoke-myto.cz/uredni-deska/jednotne-environmentalni-stanovisko-rozsireni-komercnich-prostoru-u-c-p-1898/"
+    "https://www.vysoke-myto.cz/uredni-deska/jednotne-environmentalni-stanovisko-rozsireni-komercnich-prostoru-u-c-p-1898/",
+    "https://www.vysoke-myto.cz/uredni-deska/vyrozumeni-o-zahajeni-rizeni-uo-chocen-chaty-p-c-1046-knn/"
   ],
   "board:lukova": [
     "OBLK1000C9TL-0",
@@ -6085,16 +6086,16 @@
     "OBAS1000AMX9-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-18T07:01:40.166Z",
-    "board:letohrad": "2026-12-18T07:01:40.166Z",
-    "board:zamberk": "2026-12-18T07:01:40.166Z",
-    "board:ceska-trebova": "2026-12-18T07:01:40.166Z",
-    "board:lanskroun": "2026-12-18T07:01:40.166Z",
-    "board:kraliky": "2026-12-18T07:01:40.166Z",
-    "board:vysoke-myto": "2026-12-18T07:01:40.166Z",
-    "board:lukova": "2026-12-18T07:01:40.166Z",
-    "board:tatenice": "2026-12-18T07:01:40.166Z",
-    "board:anenska-studanka": "2026-12-18T07:01:40.166Z",
+    "board:usti-nad-orlici": "2026-12-18T07:15:59.240Z",
+    "board:letohrad": "2026-12-18T07:15:59.240Z",
+    "board:zamberk": "2026-12-18T07:15:59.240Z",
+    "board:ceska-trebova": "2026-12-18T07:15:59.240Z",
+    "board:lanskroun": "2026-12-18T07:15:59.240Z",
+    "board:kraliky": "2026-12-18T07:15:59.240Z",
+    "board:vysoke-myto": "2026-12-18T07:15:59.240Z",
+    "board:lukova": "2026-12-18T07:15:59.240Z",
+    "board:tatenice": "2026-12-18T07:15:59.240Z",
+    "board:anenska-studanka": "2026-12-18T07:15:59.240Z",
     "board:okres-usti-nad-orlici": "2026-12-18T06:31:20.644Z"
   },
   "board:okres-usti-nad-orlici": [
