@@ -1842,7 +1842,7 @@
     },
     {
       "id": "227438169",
-      "price": 2650000
+      "price": 2560000
     },
     {
       "id": "227473784",
@@ -6085,16 +6085,16 @@
     "OBAS1000AMX9-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-18T06:31:20.644Z",
-    "board:letohrad": "2026-12-18T06:31:20.644Z",
-    "board:zamberk": "2026-12-18T06:31:20.644Z",
-    "board:ceska-trebova": "2026-12-18T06:31:20.644Z",
-    "board:lanskroun": "2026-12-18T06:31:20.644Z",
-    "board:kraliky": "2026-12-18T06:31:20.644Z",
-    "board:vysoke-myto": "2026-12-18T06:31:20.644Z",
-    "board:lukova": "2026-12-18T06:31:20.644Z",
-    "board:tatenice": "2026-12-18T06:31:20.644Z",
-    "board:anenska-studanka": "2026-12-18T06:31:20.644Z",
+    "board:usti-nad-orlici": "2026-12-18T06:46:07.614Z",
+    "board:letohrad": "2026-12-18T06:46:07.614Z",
+    "board:zamberk": "2026-12-18T06:46:07.614Z",
+    "board:ceska-trebova": "2026-12-18T06:46:07.614Z",
+    "board:lanskroun": "2026-12-18T06:46:07.614Z",
+    "board:kraliky": "2026-12-18T06:46:07.614Z",
+    "board:vysoke-myto": "2026-12-18T06:46:07.614Z",
+    "board:lukova": "2026-12-18T06:46:07.614Z",
+    "board:tatenice": "2026-12-18T06:46:07.614Z",
+    "board:anenska-studanka": "2026-12-18T06:46:07.614Z",
     "board:okres-usti-nad-orlici": "2026-12-18T06:31:20.644Z"
   },
   "board:okres-usti-nad-orlici": [
@@ -6164,7 +6164,14 @@
     "e41989586",
     "e42005125"
   ],
-  "byty:__changes": [],
+  "byty:__changes": [
+    {
+      "key": "2650000>2560000",
+      "source": "bazos",
+      "sourceLabel": "Bazoš.cz",
+      "at": "2026-12-18T06:45:55.586Z"
+    }
+  ],
   "pozemky-glamping:__changes": [
     {
       "key": "240258>502320",
