@@ -4544,7 +4544,8 @@
     "12375",
     "12376",
     "12380",
-    "12379"
+    "12379",
+    "12382"
   ],
   "board:letohrad": [
     "d-74944",
@@ -5905,7 +5906,9 @@
     "https://www.vysoke-myto.cz/uredni-deska/vyzva-k-prevzeti-pisemnosti-vatlavik/",
     "https://www.vysoke-myto.cz/uredni-deska/oznameni-o-konani-revize-udaju-katastru-nemovitosti-k-u-vanice/",
     "https://www.vysoke-myto.cz/uredni-deska/vv-zverejneni-navrhu-opatreni-obecne-povahy-pro-stanoveni-mistni-upravy-provozu-na-mistni-komunikaci-v-ulici-nabrezi-v-chocni/",
-    "https://www.vysoke-myto.cz/uredni-deska/aukcni-vyhlaska-prodej-majetku-v-k-u-vysoke-myto-c-j-uzsvm-h-645693-2026-hsy/"
+    "https://www.vysoke-myto.cz/uredni-deska/aukcni-vyhlaska-prodej-majetku-v-k-u-vysoke-myto-c-j-uzsvm-h-645693-2026-hsy/",
+    "https://www.vysoke-myto.cz/uredni-deska/rozhodnuti-povoleni-stavby-mista-pro-prechazeni-ul-jeronymova-vysoke-myto/",
+    "https://www.vysoke-myto.cz/uredni-deska/smlouva-o-poskytnuti-ind-dotace-v-roce-2026-coop-konzum-druzstvo-05-zm-2026/"
   ],
   "board:lukova": [
     "OBLK1000C9TL-0",
@@ -6128,16 +6131,16 @@
     "OBAS1000AMX9-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-21T13:01:59.521Z",
-    "board:letohrad": "2026-12-21T13:01:59.521Z",
-    "board:zamberk": "2026-12-21T13:01:59.521Z",
-    "board:ceska-trebova": "2026-12-21T13:01:59.521Z",
-    "board:lanskroun": "2026-12-21T13:01:59.521Z",
-    "board:kraliky": "2026-12-21T13:01:59.521Z",
-    "board:vysoke-myto": "2026-12-21T13:01:59.521Z",
-    "board:lukova": "2026-12-21T13:01:59.521Z",
-    "board:tatenice": "2026-12-21T13:01:59.521Z",
-    "board:anenska-studanka": "2026-12-21T13:01:59.521Z",
+    "board:usti-nad-orlici": "2026-12-21T13:16:03.467Z",
+    "board:letohrad": "2026-12-21T13:16:03.467Z",
+    "board:zamberk": "2026-12-21T13:16:03.467Z",
+    "board:ceska-trebova": "2026-12-21T13:16:03.467Z",
+    "board:lanskroun": "2026-12-21T13:16:03.467Z",
+    "board:kraliky": "2026-12-21T13:16:03.467Z",
+    "board:vysoke-myto": "2026-12-21T13:16:03.467Z",
+    "board:lukova": "2026-12-21T13:16:03.467Z",
+    "board:tatenice": "2026-12-21T13:16:03.467Z",
+    "board:anenska-studanka": "2026-12-21T13:16:03.467Z",
     "board:okres-usti-nad-orlici": "2026-12-21T12:31:18.857Z"
   },
   "board:okres-usti-nad-orlici": [
