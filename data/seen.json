@@ -85,10 +85,10 @@
       "failingSince": null
     },
     "board:lanskroun": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-21T07:32:30.747Z"
     },
     "board:okres-usti-nad-orlici": {
       "failing": false,
@@ -109,22 +109,22 @@
       "failingSince": null
     },
     "board:lukova": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-21T07:32:40.374Z"
     },
     "board:tatenice": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-21T07:32:40.831Z"
     },
     "board:anenska-studanka": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-21T07:32:41.295Z"
     }
   },
   "byty:sreality": [
@@ -6121,13 +6121,13 @@
     "OBAS1000AMX9-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-21T07:16:19.695Z",
-    "board:letohrad": "2026-12-21T07:16:19.695Z",
-    "board:zamberk": "2026-12-21T07:16:19.695Z",
-    "board:ceska-trebova": "2026-12-21T07:16:19.695Z",
+    "board:usti-nad-orlici": "2026-12-21T07:31:36.005Z",
+    "board:letohrad": "2026-12-21T07:31:36.005Z",
+    "board:zamberk": "2026-12-21T07:31:36.005Z",
+    "board:ceska-trebova": "2026-12-21T07:31:36.005Z",
     "board:lanskroun": "2026-12-21T07:16:19.695Z",
-    "board:kraliky": "2026-12-21T07:16:19.695Z",
-    "board:vysoke-myto": "2026-12-21T07:16:19.695Z",
+    "board:kraliky": "2026-12-21T07:31:36.005Z",
+    "board:vysoke-myto": "2026-12-21T07:31:36.005Z",
     "board:lukova": "2026-12-21T07:16:19.695Z",
     "board:tatenice": "2026-12-21T07:16:19.695Z",
     "board:anenska-studanka": "2026-12-21T07:16:19.695Z",
