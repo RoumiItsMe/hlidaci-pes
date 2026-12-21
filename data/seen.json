@@ -5909,7 +5909,8 @@
     "https://www.vysoke-myto.cz/uredni-deska/vv-zverejneni-navrhu-opatreni-obecne-povahy-pro-stanoveni-mistni-upravy-provozu-na-mistni-komunikaci-v-ulici-nabrezi-v-chocni/",
     "https://www.vysoke-myto.cz/uredni-deska/aukcni-vyhlaska-prodej-majetku-v-k-u-vysoke-myto-c-j-uzsvm-h-645693-2026-hsy/",
     "https://www.vysoke-myto.cz/uredni-deska/rozhodnuti-povoleni-stavby-mista-pro-prechazeni-ul-jeronymova-vysoke-myto/",
-    "https://www.vysoke-myto.cz/uredni-deska/smlouva-o-poskytnuti-ind-dotace-v-roce-2026-coop-konzum-druzstvo-05-zm-2026/"
+    "https://www.vysoke-myto.cz/uredni-deska/smlouva-o-poskytnuti-ind-dotace-v-roce-2026-coop-konzum-druzstvo-05-zm-2026/",
+    "https://www.vysoke-myto.cz/uredni-deska/oznameni-o-vyhlaseni-mv-7-2026-ozv-skolske-obvody-zs-vm/"
   ],
   "board:lukova": [
     "OBLK1000C9TL-0",
@@ -6132,16 +6133,16 @@
     "OBAS1000AMX9-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-21T14:01:38.171Z",
-    "board:letohrad": "2026-12-21T14:01:38.171Z",
-    "board:zamberk": "2026-12-21T14:01:38.171Z",
-    "board:ceska-trebova": "2026-12-21T14:01:38.171Z",
-    "board:lanskroun": "2026-12-21T14:01:38.171Z",
-    "board:kraliky": "2026-12-21T14:01:38.171Z",
-    "board:vysoke-myto": "2026-12-21T14:01:38.171Z",
-    "board:lukova": "2026-12-21T14:01:38.171Z",
-    "board:tatenice": "2026-12-21T14:01:38.171Z",
-    "board:anenska-studanka": "2026-12-21T14:01:38.171Z",
+    "board:usti-nad-orlici": "2026-12-21T14:16:05.489Z",
+    "board:letohrad": "2026-12-21T14:16:05.489Z",
+    "board:zamberk": "2026-12-21T14:16:05.489Z",
+    "board:ceska-trebova": "2026-12-21T14:16:05.489Z",
+    "board:lanskroun": "2026-12-21T14:16:05.489Z",
+    "board:kraliky": "2026-12-21T14:16:05.489Z",
+    "board:vysoke-myto": "2026-12-21T14:16:05.489Z",
+    "board:lukova": "2026-12-21T14:16:05.489Z",
+    "board:tatenice": "2026-12-21T14:16:05.489Z",
+    "board:anenska-studanka": "2026-12-21T14:16:05.489Z",
     "board:okres-usti-nad-orlici": "2026-12-21T13:31:20.239Z"
   },
   "board:okres-usti-nad-orlici": [
