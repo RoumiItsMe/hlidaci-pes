@@ -5493,7 +5493,9 @@
     "MULA1004ZYYF-0",
     "MULA100500K5-0",
     "MULA100508G5-0",
-    "MULA10051QDP-0"
+    "MULA10051QDP-0",
+    "MULA10051YE0-1",
+    "MULA10051YE0-0"
   ],
   "board:kraliky": [
     "https://www.kraliky.eu/vismo/uredni-deska-detail.asp?id=318505",
@@ -5910,7 +5912,9 @@
     "https://www.vysoke-myto.cz/uredni-deska/aukcni-vyhlaska-prodej-majetku-v-k-u-vysoke-myto-c-j-uzsvm-h-645693-2026-hsy/",
     "https://www.vysoke-myto.cz/uredni-deska/rozhodnuti-povoleni-stavby-mista-pro-prechazeni-ul-jeronymova-vysoke-myto/",
     "https://www.vysoke-myto.cz/uredni-deska/smlouva-o-poskytnuti-ind-dotace-v-roce-2026-coop-konzum-druzstvo-05-zm-2026/",
-    "https://www.vysoke-myto.cz/uredni-deska/oznameni-o-vyhlaseni-mv-7-2026-ozv-skolske-obvody-zs-vm/"
+    "https://www.vysoke-myto.cz/uredni-deska/oznameni-o-vyhlaseni-mv-7-2026-ozv-skolske-obvody-zs-vm/",
+    "https://www.vysoke-myto.cz/uredni-deska/oznameni-o-vyhlaseni-mv-8-2026-ozv-skolske-obvody-ms-vm/",
+    "https://www.vysoke-myto.cz/uredni-deska/verejna-vyhlaska-verejne-projednani-zmena-c-4-up-chocen/"
   ],
   "board:lukova": [
     "OBLK1000C9TL-0",
@@ -6133,16 +6137,16 @@
     "OBAS1000AMX9-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-21T16:05:02.357Z",
-    "board:letohrad": "2026-12-21T16:05:02.357Z",
-    "board:zamberk": "2026-12-21T16:05:02.357Z",
-    "board:ceska-trebova": "2026-12-21T16:05:02.357Z",
-    "board:lanskroun": "2026-12-21T16:05:02.357Z",
-    "board:kraliky": "2026-12-21T16:05:02.357Z",
-    "board:vysoke-myto": "2026-12-21T16:05:02.357Z",
-    "board:lukova": "2026-12-21T16:05:02.357Z",
-    "board:tatenice": "2026-12-21T16:05:02.357Z",
-    "board:anenska-studanka": "2026-12-21T16:05:02.357Z",
+    "board:usti-nad-orlici": "2026-12-21T16:16:08.608Z",
+    "board:letohrad": "2026-12-21T16:16:08.608Z",
+    "board:zamberk": "2026-12-21T16:16:08.608Z",
+    "board:ceska-trebova": "2026-12-21T16:16:08.608Z",
+    "board:lanskroun": "2026-12-21T16:16:08.608Z",
+    "board:kraliky": "2026-12-21T16:16:08.608Z",
+    "board:vysoke-myto": "2026-12-21T16:16:08.608Z",
+    "board:lukova": "2026-12-21T16:16:08.608Z",
+    "board:tatenice": "2026-12-21T16:16:08.608Z",
+    "board:anenska-studanka": "2026-12-21T16:16:08.608Z",
     "board:okres-usti-nad-orlici": "2026-12-21T15:46:06.724Z"
   },
   "board:okres-usti-nad-orlici": [
