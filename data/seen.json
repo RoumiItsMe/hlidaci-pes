@@ -103,10 +103,10 @@
       "failingSince": null
     },
     "board:vysoke-myto": {
-      "failing": true,
-      "lastAlertAt": "2026-12-24T15:03:22.074Z",
-      "consecutiveFailures": 195,
-      "failingSince": "2026-12-23T09:03:11.408Z"
+      "failing": false,
+      "lastAlertAt": null,
+      "consecutiveFailures": 0,
+      "failingSince": null
     },
     "board:lukova": {
       "failing": false,
@@ -5960,7 +5960,8 @@
     "https://www.vysoke-myto.cz/uredni-deska/smlouva-o-poskytnuni-indiviualni-dotace-c-02-zm-2026-provoz-a-cinnost-vmk-o-p-s-v-r-2027/",
     "https://www.vysoke-myto.cz/uredni-deska/smlouva-o-poskytnuni-indiviualni-dotace-c-03-zm-2026-provoz-a-cinnost-mg-a-ic-v-r-2027/",
     "https://www.vysoke-myto.cz/uredni-deska/smlouva-o-poskytnuti-individualni-dotace-c-04-zm-2026-vmk-mestske-kulturni-akce-v-r-2027/",
-    "https://www.vysoke-myto.cz/uredni-deska/vv-oop-stanoveni-prechodne-upravy-provozu-na-mistnich-komunikacich-v-ulicich-t-g-masaryka-a-dolni-v-chocni/"
+    "https://www.vysoke-myto.cz/uredni-deska/vv-oop-stanoveni-prechodne-upravy-provozu-na-mistnich-komunikacich-v-ulicich-t-g-masaryka-a-dolni-v-chocni/",
+    "https://www.vysoke-myto.cz/uredni-deska/vyzva-k-prevzeti-pisemnosti-kondrat/"
   ],
   "board:lukova": [
     "OBLK1000C9TL-0",
@@ -6190,7 +6191,7 @@
     "board:ceska-trebova": "2026-12-25T08:31:36.552Z",
     "board:lanskroun": "2026-12-25T08:31:36.552Z",
     "board:kraliky": "2026-12-25T08:31:36.552Z",
-    "board:vysoke-myto": "2026-12-23T08:46:05.801Z",
+    "board:vysoke-myto": "2026-12-25T08:47:07.144Z",
     "board:lukova": "2026-12-25T08:31:36.552Z",
     "board:tatenice": "2026-12-25T08:31:36.552Z",
     "board:anenska-studanka": "2026-12-25T08:31:36.552Z",
