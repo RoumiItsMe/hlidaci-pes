@@ -105,7 +105,7 @@
     "board:vysoke-myto": {
       "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 507,
+      "consecutiveFailures": 508,
       "failingSince": "2026-12-28T09:33:15.853Z"
     },
     "board:lukova": {
@@ -4610,7 +4610,8 @@
     "12397",
     "12401",
     "12402",
-    "12403"
+    "12403",
+    "12405"
   ],
   "board:letohrad": [
     "d-74944",
@@ -6218,16 +6219,16 @@
     "OBAS1000AO26-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-28T12:46:06.332Z",
-    "board:letohrad": "2026-12-28T12:46:06.332Z",
-    "board:zamberk": "2026-12-28T12:46:06.332Z",
-    "board:ceska-trebova": "2026-12-28T12:46:06.332Z",
-    "board:lanskroun": "2026-12-28T12:46:06.332Z",
-    "board:kraliky": "2026-12-28T12:46:06.332Z",
+    "board:usti-nad-orlici": "2026-12-28T13:01:57.306Z",
+    "board:letohrad": "2026-12-28T13:01:57.306Z",
+    "board:zamberk": "2026-12-28T13:01:57.306Z",
+    "board:ceska-trebova": "2026-12-28T13:01:57.306Z",
+    "board:lanskroun": "2026-12-28T13:01:57.306Z",
+    "board:kraliky": "2026-12-28T13:01:57.306Z",
     "board:vysoke-myto": "2026-12-28T09:16:06.312Z",
-    "board:lukova": "2026-12-28T12:46:06.332Z",
-    "board:tatenice": "2026-12-28T12:46:06.332Z",
-    "board:anenska-studanka": "2026-12-28T12:46:06.332Z",
+    "board:lukova": "2026-12-28T13:01:57.306Z",
+    "board:tatenice": "2026-12-28T13:01:57.306Z",
+    "board:anenska-studanka": "2026-12-28T13:01:57.306Z",
     "board:okres-usti-nad-orlici": "2026-12-28T12:31:45.104Z"
   },
   "board:okres-usti-nad-orlici": [
