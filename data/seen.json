@@ -105,7 +105,7 @@
     "board:vysoke-myto": {
       "failing": true,
       "lastAlertAt": "2026-12-29T14:17:58.646Z",
-      "consecutiveFailures": 46,
+      "consecutiveFailures": 47,
       "failingSince": "2026-12-29T08:17:57.193Z"
     },
     "board:lukova": {
@@ -2237,6 +2237,10 @@
     {
       "id": "3771551820",
       "price": 890000
+    },
+    {
+      "id": "135024716",
+      "price": null
     }
   ],
   "pozemky-glamping:bezrealitky": [
@@ -6243,16 +6247,16 @@
     "OBAS1000AO26-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-29T19:16:20.175Z",
-    "board:letohrad": "2026-12-29T19:16:20.175Z",
-    "board:zamberk": "2026-12-29T19:16:20.175Z",
-    "board:ceska-trebova": "2026-12-29T19:16:20.175Z",
-    "board:lanskroun": "2026-12-29T19:16:20.175Z",
-    "board:kraliky": "2026-12-29T19:16:20.175Z",
+    "board:usti-nad-orlici": "2026-12-29T19:31:27.547Z",
+    "board:letohrad": "2026-12-29T19:31:27.547Z",
+    "board:zamberk": "2026-12-29T19:31:27.547Z",
+    "board:ceska-trebova": "2026-12-29T19:31:27.547Z",
+    "board:lanskroun": "2026-12-29T19:31:27.547Z",
+    "board:kraliky": "2026-12-29T19:31:27.547Z",
     "board:vysoke-myto": "2026-12-29T08:09:54.082Z",
-    "board:lukova": "2026-12-29T19:16:20.175Z",
-    "board:tatenice": "2026-12-29T19:16:20.175Z",
-    "board:anenska-studanka": "2026-12-29T19:16:20.175Z",
+    "board:lukova": "2026-12-29T19:31:27.547Z",
+    "board:tatenice": "2026-12-29T19:31:27.547Z",
+    "board:anenska-studanka": "2026-12-29T19:31:27.547Z",
     "board:okres-usti-nad-orlici": "2026-12-29T19:02:06.740Z"
   },
   "board:okres-usti-nad-orlici": [
