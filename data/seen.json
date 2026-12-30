@@ -105,7 +105,7 @@
     "board:vysoke-myto": {
       "failing": true,
       "lastAlertAt": "2026-12-29T14:17:58.646Z",
-      "consecutiveFailures": 104,
+      "consecutiveFailures": 105,
       "failingSince": "2026-12-29T08:17:57.193Z"
     },
     "board:lukova": {
@@ -3056,7 +3056,7 @@
     },
     {
       "id": "226912198",
-      "price": 32693
+      "price": 107965
     },
     {
       "id": "226964473",
@@ -4341,6 +4341,10 @@
     {
       "fingerprint": "995000_3",
       "source": "RealityMIX.cz"
+    },
+    {
+      "fingerprint": "107965_661",
+      "source": "Bazoš.cz"
     }
   ],
   "board:usti-nad-orlici": [
@@ -6269,16 +6273,16 @@
     "OBAS1000AO26-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-30T09:16:33.394Z",
-    "board:letohrad": "2026-12-30T09:16:33.394Z",
-    "board:zamberk": "2026-12-30T09:16:33.394Z",
-    "board:ceska-trebova": "2026-12-30T09:16:33.394Z",
-    "board:lanskroun": "2026-12-30T09:16:33.394Z",
-    "board:kraliky": "2026-12-30T09:16:33.394Z",
+    "board:usti-nad-orlici": "2026-12-30T09:31:23.911Z",
+    "board:letohrad": "2026-12-30T09:31:23.911Z",
+    "board:zamberk": "2026-12-30T09:31:23.911Z",
+    "board:ceska-trebova": "2026-12-30T09:31:23.911Z",
+    "board:lanskroun": "2026-12-30T09:31:23.911Z",
+    "board:kraliky": "2026-12-30T09:31:23.911Z",
     "board:vysoke-myto": "2026-12-29T08:09:54.082Z",
-    "board:lukova": "2026-12-30T09:16:33.394Z",
-    "board:tatenice": "2026-12-30T09:16:33.394Z",
-    "board:anenska-studanka": "2026-12-30T09:16:33.394Z",
+    "board:lukova": "2026-12-30T09:31:23.911Z",
+    "board:tatenice": "2026-12-30T09:31:23.911Z",
+    "board:anenska-studanka": "2026-12-30T09:31:23.911Z",
     "board:okres-usti-nad-orlici": "2026-12-30T09:01:39.582Z"
   },
   "board:okres-usti-nad-orlici": [
@@ -6367,5 +6371,12 @@
       "at": "2026-12-27T13:31:09.644Z"
     }
   ],
-  "pozemky-glamping:__changes": []
+  "pozemky-glamping:__changes": [
+    {
+      "key": "32693>107965",
+      "source": "bazos",
+      "sourceLabel": "Bazoš.cz",
+      "at": "2026-12-30T09:31:23.511Z"
+    }
+  ]
 }
