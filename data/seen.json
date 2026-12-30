@@ -85,10 +85,10 @@
       "failingSince": null
     },
     "board:lanskroun": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-30T22:04:12.801Z"
     },
     "board:okres-usti-nad-orlici": {
       "failing": false,
@@ -105,20 +105,20 @@
     "board:vysoke-myto": {
       "failing": true,
       "lastAlertAt": "2026-12-30T14:33:13.701Z",
-      "consecutiveFailures": 156,
+      "consecutiveFailures": 157,
       "failingSince": "2026-12-29T08:17:57.193Z"
     },
     "board:lukova": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-30T22:06:29.358Z"
     },
     "board:tatenice": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2026-12-30T22:08:03.265Z"
     },
     "board:anenska-studanka": {
       "failing": false,
@@ -6293,16 +6293,16 @@
     "OBAS1000AO26-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2026-12-30T21:46:49.550Z",
-    "board:letohrad": "2026-12-30T21:46:49.550Z",
-    "board:zamberk": "2026-12-30T21:46:49.550Z",
-    "board:ceska-trebova": "2026-12-30T21:46:49.550Z",
+    "board:usti-nad-orlici": "2026-12-30T22:01:43.241Z",
+    "board:letohrad": "2026-12-30T22:01:43.241Z",
+    "board:zamberk": "2026-12-30T22:01:43.241Z",
+    "board:ceska-trebova": "2026-12-30T22:01:43.241Z",
     "board:lanskroun": "2026-12-30T21:46:49.550Z",
-    "board:kraliky": "2026-12-30T21:46:49.550Z",
+    "board:kraliky": "2026-12-30T22:01:43.241Z",
     "board:vysoke-myto": "2026-12-29T08:09:54.082Z",
     "board:lukova": "2026-12-30T21:46:49.550Z",
     "board:tatenice": "2026-12-30T21:46:49.550Z",
-    "board:anenska-studanka": "2026-12-30T21:46:49.550Z",
+    "board:anenska-studanka": "2026-12-30T22:01:43.241Z",
     "board:okres-usti-nad-orlici": "2026-12-30T21:16:27.731Z"
   },
   "board:okres-usti-nad-orlici": [
