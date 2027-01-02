@@ -1,10 +1,10 @@
 {
   "__health": {
     "byty:sreality": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2027-01-02T15:01:16.244Z"
     },
     "byty:bezrealitky": {
       "failing": false,
@@ -31,10 +31,10 @@
       "failingSince": null
     },
     "pozemky-glamping:sreality": {
-      "failing": false,
+      "failing": true,
       "lastAlertAt": null,
-      "consecutiveFailures": 0,
-      "failingSince": null
+      "consecutiveFailures": 1,
+      "failingSince": "2027-01-02T15:01:43.105Z"
     },
     "pozemky-glamping:bezrealitky": {
       "failing": false,
@@ -105,7 +105,7 @@
     "board:vysoke-myto": {
       "failing": true,
       "lastAlertAt": "2027-01-02T14:18:04.535Z",
-      "consecutiveFailures": 224,
+      "consecutiveFailures": 225,
       "failingSince": "2026-12-31T08:03:07.246Z"
     },
     "board:lukova": {
@@ -6324,16 +6324,16 @@
     "OBAS1000AO26-0"
   ],
   "__boardChecks": {
-    "board:usti-nad-orlici": "2027-01-02T14:46:42.833Z",
-    "board:letohrad": "2027-01-02T14:46:42.833Z",
-    "board:zamberk": "2027-01-02T14:46:42.833Z",
-    "board:ceska-trebova": "2027-01-02T14:46:42.833Z",
-    "board:lanskroun": "2027-01-02T14:46:42.833Z",
-    "board:kraliky": "2027-01-02T14:46:42.833Z",
+    "board:usti-nad-orlici": "2027-01-02T15:01:54.209Z",
+    "board:letohrad": "2027-01-02T15:01:54.209Z",
+    "board:zamberk": "2027-01-02T15:01:54.209Z",
+    "board:ceska-trebova": "2027-01-02T15:01:54.209Z",
+    "board:lanskroun": "2027-01-02T15:01:54.209Z",
+    "board:kraliky": "2027-01-02T15:01:54.209Z",
     "board:vysoke-myto": "2026-12-31T07:52:59.091Z",
-    "board:lukova": "2027-01-02T14:46:42.833Z",
-    "board:tatenice": "2027-01-02T14:46:42.833Z",
-    "board:anenska-studanka": "2027-01-02T14:46:42.833Z",
+    "board:lukova": "2027-01-02T15:01:54.209Z",
+    "board:tatenice": "2027-01-02T15:01:54.209Z",
+    "board:anenska-studanka": "2027-01-02T15:01:54.209Z",
     "board:okres-usti-nad-orlici": "2027-01-02T14:46:42.833Z"
   },
   "board:okres-usti-nad-orlici": [
